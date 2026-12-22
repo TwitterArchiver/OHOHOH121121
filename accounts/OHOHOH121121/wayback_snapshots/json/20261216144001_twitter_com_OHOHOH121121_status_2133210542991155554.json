@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2133210542991155554",
+    "created_at": "2026-12-16T14:40:01.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T15:40:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133210542991155554"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "835567578760163328",
+          "start": 3,
+          "username": "lusin01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133210542991155554",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 68
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133036539001397519",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lusin01: 难道画师一天有48个小时吗？\n画师可以接受花了时间在绘画上，因此没时间去社交，运动，学其他的技能，很多画师的家境也并不支持他们脱产创作，很多画师都是边工作边画画的，为什么ai支持者会认为掌握一门绘画技能是特权？\n你不会，只是因为你没有把时间放在精进技能…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2133210542991155554",
+        "created_at": "2026-12-16T14:40:01.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T15:40:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133210542991155554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "835567578760163328",
+              "start": 3,
+              "username": "lusin01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133210542991155554",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 68
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133036539001397519",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lusin01: 难道画师一天有48个小时吗？\n画师可以接受花了时间在绘画上，因此没时间去社交，运动，学其他的技能，很多画师的家境也并不支持他们脱产创作，很多画师都是边工作边画画的，为什么ai支持者会认为掌握一门绘画技能是特权？\n你不会，只是因为你没有把时间放在精进技能…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "835567578760163328",
+        "conversation_id": "2133036539001397519",
+        "created_at": "2026-12-16T03:08:35.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T04:08:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133036539001397519"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/thrumboabbbaa/…",
+              "end": 153,
+              "expanded_url": "https://twitter.com/thrumboabbbaa/status/2132792842707935314",
+              "start": 130,
+              "url": "https://t.co/9ipG4gVE01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133036539001397519",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 23593,
+          "like_count": 790,
+          "quote_count": 2,
+          "reply_count": 10,
+          "retweet_count": 68
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132792842707935314",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "难道画师一天有48个小时吗？\n画师可以接受花了时间在绘画上，因此没时间去社交，运动，学其他的技能，很多画师的家境也并不支持他们脱产创作，很多画师都是边工作边画画的，为什么ai支持者会认为掌握一门绘画技能是特权？\n你不会，只是因为你没有把时间放在精进技能上罢了 https://t.co/9ipG4gVE01"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133210542991155554",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 648,
+          "following_count": 1155,
+          "like_count": 14075,
+          "listed_count": 2,
+          "media_count": 572,
+          "tweet_count": 3566
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-02-25T19:10:09.000Z",
+        "description": "just draw sth.",
+        "id": "835567578760163328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133176342380425217",
+        "name": "spaaaaaaaa",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/835567578760163328/1723864797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1690947629189136384/RLU_hx4N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2704,
+          "following_count": 1272,
+          "like_count": 4257,
+          "listed_count": 8,
+          "media_count": 125,
+          "tweet_count": 1625
+        },
+        "url": "",
+        "username": "lusin01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

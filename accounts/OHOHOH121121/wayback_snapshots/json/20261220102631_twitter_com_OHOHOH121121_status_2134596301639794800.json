@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2134370005060084069",
+    "created_at": "2026-12-20T10:26:31.000Z",
+    "display_text_range": [
+      30,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T11:26:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134596301639794800"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1895066598307737600",
+          "start": 0,
+          "username": "zhoxingy350110"
+        },
+        {
+          "end": 29,
+          "id": "2083858416402079745",
+          "start": 16,
+          "username": "EvansRichter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134596301639794800",
+    "in_reply_to_user_id": "1895066598307737600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134370950003179605",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhoxingy350110 @EvansRichter 当你已经得了癌症却还要工作时你会去找吗？而不是更便利的方式吗？\n精神病患者有些就是因为不想和害怕接触到社会人才改成这种工作啊.....🫠🫠"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2134370005060084069",
+        "created_at": "2026-12-20T10:26:31.000Z",
+        "display_text_range": [
+          30,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T11:26:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134596301639794800"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1895066598307737600",
+              "start": 0,
+              "username": "zhoxingy350110"
+            },
+            {
+              "end": 29,
+              "id": "2083858416402079745",
+              "start": 16,
+              "username": "EvansRichter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134596301639794800",
+        "in_reply_to_user_id": "1895066598307737600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134370950003179605",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhoxingy350110 @EvansRichter 当你已经得了癌症却还要工作时你会去找吗？而不是更便利的方式吗？\n精神病患者有些就是因为不想和害怕接触到社会人才改成这种工作啊.....🫠🫠"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1895066598307737600",
+        "conversation_id": "2134370005060084069",
+        "created_at": "2026-12-19T19:31:03.000Z",
+        "display_text_range": [
+          14,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T20:31:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134370950003179605"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2083858416402079745",
+              "start": 0,
+              "username": "EvansRichter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134370950003179605",
+        "in_reply_to_user_id": "2083858416402079745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 185,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134370005060084069",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EvansRichter 不去找正经工作，哪怕是摇奶茶做美甲呢，却去做这种畸形的、伤害自己的事情获得报酬，只会一步步将自己拉进深渊，难道她们的使命是振兴家族所以才这样吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134596301639794800",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 651,
+          "following_count": 1165,
+          "like_count": 14150,
+          "listed_count": 2,
+          "media_count": 578,
+          "tweet_count": 3595
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-27T11:01:18.000Z",
+        "description": "",
+        "id": "1895066598307737600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134395793851515187",
+        "name": "ThirdCosmicVelocity",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1895066598307737600/1797709212",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134373462152257536/O9qpcmk1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 33,
+          "like_count": 5997,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 105
+        },
+        "url": "",
+        "username": "zhoxingy350110",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男\n小号@AurelianOrient  是里推，欢迎熟人来和我玩。\n🇵🇸🕊️\n欢迎互fo，互fo欢迎扩列",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 4,
+                "username": "AurelianOrient"
+              }
+            ]
+          }
+        },
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134595003188220131",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2134541206793449788",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130944671119814656/NIGSLbSn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 838,
+          "following_count": 1717,
+          "like_count": 32304,
+          "listed_count": 1,
+          "media_count": 249,
+          "tweet_count": 8629
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

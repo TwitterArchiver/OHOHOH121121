@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2114051015259636010",
+    "created_at": "2026-10-24T17:46:53.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T18:46:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114051015259636010"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1819337457256501248",
+          "start": 3,
+          "username": "pawkittty"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114051015259636010",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 760
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113744904371204135",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pawkittty: el mundo seria mejor si los hombres mandaran audios gimiendo en vez d foto pitos"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2114051015259636010",
+        "created_at": "2026-10-24T17:46:53.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:46:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114051015259636010"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1819337457256501248",
+              "start": 3,
+              "username": "pawkittty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114051015259636010",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 760
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113744904371204135",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pawkittty: el mundo seria mejor si los hombres mandaran audios gimiendo en vez d foto pitos"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1819337457256501248",
+        "conversation_id": "2113744904371204135",
+        "created_at": "2026-10-23T21:30:31.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T22:30:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113744904371204135"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113744904371204135",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 115,
+          "impression_count": 45193,
+          "like_count": 3931,
+          "quote_count": 55,
+          "reply_count": 37,
+          "retweet_count": 760
+        },
+        "reply_settings": "everyone",
+        "text": "el mundo seria mejor si los hombres mandaran audios gimiendo en vez d foto pitos"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114051015259636010",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 519,
+          "following_count": 987,
+          "like_count": 12016,
+          "listed_count": 2,
+          "media_count": 417,
+          "tweet_count": 2917
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-02T11:40:39.000Z",
+        "description": "perverted canine 🐾",
+        "id": "1819337457256501248",
+        "is_identity_verified": false,
+        "location": "18 ",
+        "most_recent_tweet_id": "2114041604151611838",
+        "name": "⪩ ⪨ ꠹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1819337457256501248/1792775575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113680030039412738/kGCuoWe9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 38,
+          "like_count": 89,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "pawkittty",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

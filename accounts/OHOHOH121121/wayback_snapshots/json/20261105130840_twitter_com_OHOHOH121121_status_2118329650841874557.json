@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2118321271813603423",
+    "created_at": "2026-11-05T13:08:40.000Z",
+    "display_text_range": [
+      10,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:08:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118329650841874557"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "3238412713",
+          "start": 0,
+          "username": "isle1021"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118329650841874557",
+    "in_reply_to_user_id": "3238412713",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118329428552167718",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@isle1021 (⁠o⁠´⁠･⁠_⁠･⁠)⁠っ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2118321271813603423",
+        "created_at": "2026-11-05T13:08:40.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:08:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118329650841874557"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "3238412713",
+              "start": 0,
+              "username": "isle1021"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118329650841874557",
+        "in_reply_to_user_id": "3238412713",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118329428552167718",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@isle1021 (⁠o⁠´⁠･⁠_⁠･⁠)⁠っ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3238412713",
+        "conversation_id": "2118321271813603423",
+        "created_at": "2026-11-05T13:07:47.000Z",
+        "display_text_range": [
+          14,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:07:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118329428552167718"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2026259002813005824",
+              "start": 0,
+              "username": "OHOHOH121121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118329428552167718",
+        "in_reply_to_user_id": "2026259002813005824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118328105895116893",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OHOHOH121121 被当成那群男人的玩物我真的觉得无比耻辱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118329650841874557",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 561,
+          "following_count": 1048,
+          "like_count": 12315,
+          "listed_count": 2,
+          "media_count": 453,
+          "tweet_count": 3067
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-07T01:50:39.000Z",
+        "description": "我叫李在焕。记录一下日常的随感、兴趣爱好以及生活点滴。 副号 →@Neptunus1027 匿名提问 →https://t.co/jMqoZhh7b6\n#异能派艺人集团垃圾复仇者联盟 \n#異能派芸人集団カスアベンジャーズ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 91,
+                "start": 76,
+                "tag": "异能派艺人集团垃圾复仇者联盟"
+              },
+              {
+                "end": 110,
+                "start": 93,
+                "tag": "異能派芸人集団カスアベンジャーズ"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 45,
+                "start": 32,
+                "username": "Neptunus1027"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/isle1021",
+                "end": 75,
+                "expanded_url": "https://ngl.link/isle1021",
+                "start": 52,
+                "url": "https://t.co/jMqoZhh7b6"
+              }
+            ]
+          }
+        },
+        "id": "3238412713",
+        "is_identity_verified": false,
+        "location": "异能派艺人集团垃圾复仇者联盟 ",
+        "most_recent_tweet_id": "2118329428552167718",
+        "name": "李在焕(旧名: 朝雾 千种, 仓光)",
+        "pinned_tweet_id": "2072991799271166435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3238412713/1793000147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118172510508449792/0gukDNAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1517,
+          "following_count": 1435,
+          "like_count": 60569,
+          "listed_count": 10,
+          "media_count": 10375,
+          "tweet_count": 85057
+        },
+        "url": "",
+        "username": "isle1021",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

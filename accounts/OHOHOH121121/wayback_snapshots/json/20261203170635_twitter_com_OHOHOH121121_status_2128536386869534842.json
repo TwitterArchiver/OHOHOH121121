@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2128495982694608929",
+    "created_at": "2026-12-03T17:06:35.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T18:06:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128536386869534842"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "3238412713",
+          "start": 0,
+          "username": "isle1021"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128536386869534842",
+    "in_reply_to_user_id": "3238412713",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128495982694608929",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@isle1021 如此厉害....."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2128495982694608929",
+        "created_at": "2026-12-03T17:06:35.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T18:06:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128536386869534842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "3238412713",
+              "start": 0,
+              "username": "isle1021"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128536386869534842",
+        "in_reply_to_user_id": "3238412713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128495982694608929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@isle1021 如此厉害....."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3238412713",
+        "conversation_id": "2128495982694608929",
+        "created_at": "2026-12-03T14:26:02.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:26:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128495982694608929"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128495982694608929",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 122,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我是日本人\n我学汉语学了八个月\n这阵子虽然只是在推特上但也接触了不少中国人\n在这期间我曾好几次遇到过“我真的该继续学中文吗”这样的时刻也曾反复问过自己的内心\n正因为这样我觉得能和中国人接触真是太好了所以才这么说\n\n谢谢你跟我说你想了解日语和日本也很感谢你说愿意教我中文!!\n以后也请多关照!!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128536386869534842",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 1097,
+          "like_count": 13305,
+          "listed_count": 2,
+          "media_count": 513,
+          "tweet_count": 3363
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-07T01:50:39.000Z",
+        "description": "我叫李在焕。记录一下日常的随感、兴趣爱好以及生活点滴。 副号 →@Neptunus1027 匿名提问 →https://t.co/jMqoZhh7b6\n#异能派艺人集团垃圾复仇者联盟 \n#異能派芸人集団カスアベンジャーズ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 91,
+                "start": 76,
+                "tag": "异能派艺人集团垃圾复仇者联盟"
+              },
+              {
+                "end": 110,
+                "start": 93,
+                "tag": "異能派芸人集団カスアベンジャーズ"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 45,
+                "start": 32,
+                "username": "Neptunus1027"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/isle1021",
+                "end": 75,
+                "expanded_url": "https://ngl.link/isle1021",
+                "start": 52,
+                "url": "https://t.co/jMqoZhh7b6"
+              }
+            ]
+          }
+        },
+        "id": "3238412713",
+        "is_identity_verified": false,
+        "location": "异能派艺人集团垃圾复仇者联盟 ",
+        "most_recent_tweet_id": "2128495982694608929",
+        "name": "李在焕(旧名: 朝雾 千种, 仓光)",
+        "pinned_tweet_id": "2072991799271166435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3238412713/1795130532",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124706543497318400/WahSSTW6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1590,
+          "following_count": 1507,
+          "like_count": 64117,
+          "listed_count": 10,
+          "media_count": 10609,
+          "tweet_count": 85867
+        },
+        "url": "",
+        "username": "isle1021",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

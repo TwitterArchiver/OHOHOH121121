@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2121450960421802025",
+    "created_at": "2026-11-14T03:51:38.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T04:51:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121450960421802025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2090098216331284480",
+          "start": 3,
+          "username": "linfrhsgs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121450960421802025",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121213597925912915",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @linfrhsgs: 被一堆搞racist的吓死了，我真的不懂。讲中国人多数长得丑，一堆人会说我racist辱华，但是当这些人讲黑人印度人，甚至只是深肤色的人很丑看起来很脏，恶心，而我说他们racist的时候，他们又要开始说什么事实，或者说什么你和黑人有什么性关系什么的…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2121450960421802025",
+        "created_at": "2026-11-14T03:51:38.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T04:51:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121450960421802025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2090098216331284480",
+              "start": 3,
+              "username": "linfrhsgs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121450960421802025",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121213597925912915",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @linfrhsgs: 被一堆搞racist的吓死了，我真的不懂。讲中国人多数长得丑，一堆人会说我racist辱华，但是当这些人讲黑人印度人，甚至只是深肤色的人很丑看起来很脏，恶心，而我说他们racist的时候，他们又要开始说什么事实，或者说什么你和黑人有什么性关系什么的…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090098216331284480",
+        "conversation_id": "2121213597925912915",
+        "created_at": "2026-11-13T12:08:26.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:08:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121213597925912915"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121213597925912915",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "被一堆搞racist的吓死了，我真的不懂。讲中国人多数长得丑，一堆人会说我racist辱华，但是当这些人讲黑人印度人，甚至只是深肤色的人很丑看起来很脏，恶心，而我说他们racist的时候，他们又要开始说什么事实，或者说什么你和黑人有什么性关系什么的\n我还说长得白的看起来跟鬼一样看起来要病死似的呵呵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121450960421802025",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 1074,
+          "like_count": 12580,
+          "listed_count": 2,
+          "media_count": 472,
+          "tweet_count": 3167
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T15:29:37.000Z",
+        "description": "",
+        "id": "2090098216331284480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121315169968255407",
+        "name": "lin",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090099256841621504/R1DV9rNO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 16,
+          "like_count": 1614,
+          "listed_count": 0,
+          "media_count": 238,
+          "tweet_count": 477
+        },
+        "url": "",
+        "username": "linfrhsgs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

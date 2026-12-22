@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2130934728056549625",
+    "created_at": "2026-12-10T10:29:57.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T11:29:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130973286985290183"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2090098216331284480",
+          "start": 0,
+          "username": "linfrhsgs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130973286985290183",
+    "in_reply_to_user_id": "2090098216331284480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130948336039628835",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@linfrhsgs 对。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2130934728056549625",
+        "created_at": "2026-12-10T10:29:57.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T11:29:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130973286985290183"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2090098216331284480",
+              "start": 0,
+              "username": "linfrhsgs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130973286985290183",
+        "in_reply_to_user_id": "2090098216331284480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130948336039628835",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@linfrhsgs 对。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090098216331284480",
+        "conversation_id": "2130934728056549625",
+        "created_at": "2026-12-10T08:50:49.000Z",
+        "display_text_range": [
+          14,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T09:50:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130948336039628835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2026259002813005824",
+              "start": 0,
+              "username": "OHOHOH121121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130948336039628835",
+        "in_reply_to_user_id": "2026259002813005824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130938904622842159",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OHOHOH121121 感觉dy就是那种，\n恋童癖✓\n性骚扰✓\n擦边✓\n软色情✓\n硬色情✓\n性取向歧视✓\n性别认知歧视✓\n种族歧视✓\n肤色歧视✓\n\n正常发言-被骂\n阐述不公平待遇-疯狂玩梗被骂\n对于逝者的惋惜悼念 -玩梗+侮辱逝者\n\n懒得打字了，反正非常诡异一平台就是了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130973286985290183",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 1095,
+          "like_count": 13422,
+          "listed_count": 2,
+          "media_count": 528,
+          "tweet_count": 3412
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T15:29:37.000Z",
+        "description": "",
+        "id": "2090098216331284480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130948336039628835",
+        "name": "lin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090098216331284480/1794955431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122823056314011648/nYP1a1Ag_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 270,
+          "following_count": 17,
+          "like_count": 2967,
+          "listed_count": 0,
+          "media_count": 334,
+          "tweet_count": 785
+        },
+        "url": "",
+        "username": "linfrhsgs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

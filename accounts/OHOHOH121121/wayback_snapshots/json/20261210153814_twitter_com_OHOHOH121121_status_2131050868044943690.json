@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2131050868044943690",
+    "created_at": "2026-12-10T15:38:14.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T16:38:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131050868044943690"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1950042188332847104",
+          "start": 3,
+          "username": "Uselessli_ion"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131050868044943690",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 52
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130719047750918264",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Uselessli_ion: 我每天都因为画画太丑很想哭啊🥲🫠"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2131050868044943690",
+        "created_at": "2026-12-10T15:38:14.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T16:38:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131050868044943690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1950042188332847104",
+              "start": 3,
+              "username": "Uselessli_ion"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131050868044943690",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 52
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130719047750918264",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Uselessli_ion: 我每天都因为画画太丑很想哭啊🥲🫠"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1950042188332847104",
+        "conversation_id": "2130719047750918264",
+        "created_at": "2026-12-09T17:39:42.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T18:39:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130719047750918264"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130719047750918264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6736,
+          "like_count": 215,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "我每天都因为画画太丑很想哭啊🥲🫠"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131050868044943690",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 1096,
+          "like_count": 13451,
+          "listed_count": 2,
+          "media_count": 530,
+          "tweet_count": 3419
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-29T03:54:46.000Z",
+        "description": "18 | MT\n经常散发负面情绪，关注需谨慎。\n只画我想画的。",
+        "id": "1950042188332847104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131048421142458749",
+        "name": "ionuseless",
+        "pinned_tweet_id": "2056968490171715776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1950042188332847104/1779255142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056971268998709248/_Z-y52Hb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 74,
+          "following_count": 33,
+          "like_count": 735,
+          "listed_count": 0,
+          "media_count": 215,
+          "tweet_count": 501
+        },
+        "url": "",
+        "username": "Uselessli_ion",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

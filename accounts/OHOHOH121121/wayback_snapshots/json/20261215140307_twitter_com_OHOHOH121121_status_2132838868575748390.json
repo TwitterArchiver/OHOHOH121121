@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2132838868575748390",
+    "created_at": "2026-12-15T14:03:07.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T15:03:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132838868575748390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1758345678210871296",
+          "start": 3,
+          "username": "jin40977139"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132838868575748390",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132687296948212157",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jin40977139: 今天就来加入我们吧！韩国时间晚上9点到11点！其他相关文章也会在韩国时间晚上9点翻译成中文发布在我的账号上，请稍后回来查看并广泛分享！也请分享这篇帖子！谢谢！\n\n🚨Hash General Public 措辞变更通知，“请求立法非自愿强奸”，今…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1312,
+        "media_key": "3_2132687273846325248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZjTxq6bQAARLE8.jpg",
+        "width": 1199
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2132838868575748390",
+        "created_at": "2026-12-15T14:03:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T15:03:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132838868575748390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1758345678210871296",
+              "start": 3,
+              "username": "jin40977139"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132838868575748390",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132687296948212157",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jin40977139: 今天就来加入我们吧！韩国时间晚上9点到11点！其他相关文章也会在韩国时间晚上9点翻译成中文发布在我的账号上，请稍后回来查看并广泛分享！也请分享这篇帖子！谢谢！\n\n🚨Hash General Public 措辞变更通知，“请求立法非自愿强奸”，今…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132687273846325248"
+          ]
+        },
+        "author_id": "1758345678210871296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132687296948212157",
+        "created_at": "2026-12-15T04:00:49.000Z",
+        "display_text_range": [
+          0,
+          157
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T05:00:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132687296948212157"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F7ZgAtUfVc",
+              "end": 181,
+              "expanded_url": "https://x.com/jin40977139/status/2132687296948212157/photo/1",
+              "media_key": "3_2132687273846325248",
+              "start": 158,
+              "url": "https://t.co/F7ZgAtUfVc"
+            },
+            {
+              "display_url": "x.com/pattagjo0813/s…",
+              "end": 205,
+              "expanded_url": "https://twitter.com/pattagjo0813/status/2132631565188690113",
+              "start": 182,
+              "url": "https://t.co/T1mmWYb4nZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132687296948212157",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132687273846325248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 233,
+                "id": "1871292172915580928",
+                "start": 220,
+                "username": "nythingbutxx"
+              },
+              {
+                "end": 245,
+                "id": "2075962385333096448",
+                "start": 234,
+                "username": "minseo__S2"
+              }
+            ]
+          },
+          "text": "今天就来加入我们吧！韩国时间晚上9点到11点！其他相关文章也会在韩国时间晚上9点翻译成中文发布在我的账号上，请稍后回来查看并广泛分享！也请分享这篇帖子！谢谢！\n\n🚨Hash General Public 措辞变更通知，“请求立法非自愿强奸”，今天，12/15（星期二），晚上 9:00 - 11:00，韩国时间 🚨\n\n终于，今天是第一次总攻的最后一天了。第一次总攻击已经结束，但总攻击仍将定期持续，直至非自愿强奸罪立法！\n\n🔥 哈希枪短语（@nythingbutxx、@minseo__S2 意见/Grog 帮助）\n\n# 未经同意的性行为是犯罪\n# 同意的标准，而不是抵抗的标准\n# 介绍非自愿强奸罪\n# 동의안한성관계는_범죄다\n# 저항아닌_동의기준\n# 비동의강간죄_도입하라\n\n🔥 反限制评论\n\n侵犯性自决权是犯罪行为\n立即立法联合国推荐的同意标准\n\n今天是最后一天，希望能像昨天一样上涨🥹祝大家好运🔥🔥"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1674,
+          "like_count": 23,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132631565188690113",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "今天就来加入我们吧！韩国时间晚上9点到11点！其他相关文章也会在韩国时间晚上9点翻译成中文发布在我的账号上，请稍后回来查看并广泛分享！也请分享这篇帖子！谢谢！\n\n🚨Hash General Public 措辞变更通知，“请求立法非自愿强奸”，今天，12/15（星期二），晚上 9:00 - 11:00，韩国时间 🚨 https://t.co/F7ZgAtUfVc https://t.co/T1mmWYb4nZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132838868575748390",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 650,
+          "following_count": 1157,
+          "like_count": 14050,
+          "listed_count": 2,
+          "media_count": 566,
+          "tweet_count": 3551
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T04:21:01.000Z",
+        "description": "🤏🤏🤙남혐있음. 욕 많이 씀. 성격 개 지랄맞음. 남자 다 꺼져. 어느정도인지는 모르겠지만 페미임. 여성 우월주의자임.블레디.\n여자 좋아♡\n트위터 중독자💅✨\n여성 전용 PC방을 차리고싶어요",
+        "id": "1758345678210871296",
+        "is_identity_verified": false,
+        "location": "나 한녀야. 내가 남자면 바로 죽을게",
+        "most_recent_tweet_id": "2132838485757448696",
+        "name": "진(상태:🏋🩸🤬💢)",
+        "pinned_tweet_id": "2132815902068646147",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758345678210871296/1796644396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128127619480875008/IDeCRJbQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 365,
+          "following_count": 304,
+          "like_count": 53743,
+          "listed_count": 2,
+          "media_count": 112,
+          "tweet_count": 17410
+        },
+        "url": "",
+        "username": "jin40977139",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

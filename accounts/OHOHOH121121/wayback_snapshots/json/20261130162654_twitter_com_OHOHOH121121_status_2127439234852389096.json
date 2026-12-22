@@ -1,0 +1,183 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127439206754746370"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2127439234852389096",
+    "created_at": "2026-11-30T16:26:54.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T17:26:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127439234852389096"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/y3fcXJbNCw",
+          "end": 23,
+          "expanded_url": "https://x.com/OHOHOH121121/status/2127439234852389096/video/1",
+          "media_key": "13_2127439206754746370",
+          "start": 0,
+          "url": "https://t.co/y3fcXJbNCw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127439234852389096",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2127439206754746370"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/y3fcXJbNCw"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15069,
+        "height": 1280,
+        "media_key": "13_2127439206754746370",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127439206754746370/img/CKe_WoWrTZS6dknc.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127439206754746370/vid/avc1/320x568/l6U4TvHNcYS8Zfm_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127439206754746370/vid/avc1/480x852/PzkW1_SPvwvNc0HN.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127439206754746370/vid/avc1/720x1280/PE0ZtMz6LZigakZc.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127439206754746370/pl/bnBzlpNmYFHh-zMJ.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127439206754746370"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2127439234852389096",
+        "created_at": "2026-11-30T16:26:54.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:26:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127439234852389096"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/y3fcXJbNCw",
+              "end": 23,
+              "expanded_url": "https://x.com/OHOHOH121121/status/2127439234852389096/video/1",
+              "media_key": "13_2127439206754746370",
+              "start": 0,
+              "url": "https://t.co/y3fcXJbNCw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127439234852389096",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2127439206754746370"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/y3fcXJbNCw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127439234852389096",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 1095,
+          "like_count": 13133,
+          "listed_count": 2,
+          "media_count": 509,
+          "tweet_count": 3317
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

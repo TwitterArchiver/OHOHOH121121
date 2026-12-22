@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127466748723200000"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2127466758680547768",
+    "created_at": "2026-11-30T18:16:16.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T19:16:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127466758680547768"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hUdNmBZCUS",
+          "end": 161,
+          "expanded_url": "https://x.com/OHOHOH121121/status/2127466758680547768/photo/1",
+          "media_key": "3_2127466748723200000",
+          "start": 138,
+          "url": "https://t.co/hUdNmBZCUS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127466758680547768",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127466748723200000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "成员可可露露，人型的时候是粉发中非混血肌肉女。\n本体是一只粉色绵羊，在系统里常用形象，偶尔才变人。\n以前是系统里破坏力（初次见到她把建好的里世界破坏掉一半）最恐怖的人，但现在在希雅的治疗和我们的帮助下好了很多很多。（加上我们这里环境稳定了下来现在没有破坏也能好好交流交友了） https://t.co/hUdNmBZCUS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3456,
+        "media_key": "3_2127466748723200000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZHvHUaAAAGpgK.jpg",
+        "width": 2592
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127466748723200000"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2127466758680547768",
+        "created_at": "2026-11-30T18:16:16.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T19:16:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127466758680547768"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hUdNmBZCUS",
+              "end": 161,
+              "expanded_url": "https://x.com/OHOHOH121121/status/2127466758680547768/photo/1",
+              "media_key": "3_2127466748723200000",
+              "start": 138,
+              "url": "https://t.co/hUdNmBZCUS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127466758680547768",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127466748723200000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "成员可可露露，人型的时候是粉发中非混血肌肉女。\n本体是一只粉色绵羊，在系统里常用形象，偶尔才变人。\n以前是系统里破坏力（初次见到她把建好的里世界破坏掉一半）最恐怖的人，但现在在希雅的治疗和我们的帮助下好了很多很多。（加上我们这里环境稳定了下来现在没有破坏也能好好交流交友了） https://t.co/hUdNmBZCUS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127466758680547768",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 1095,
+          "like_count": 13140,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 3320
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

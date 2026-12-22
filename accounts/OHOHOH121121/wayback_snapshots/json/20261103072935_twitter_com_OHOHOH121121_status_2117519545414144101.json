@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2117519545414144101",
+    "created_at": "2026-11-03T07:29:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T08:29:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117519545414144101"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1908485213325582337",
+          "start": 3,
+          "username": "qi06190610"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117519545414144101",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117213285586018810",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qi06190610: 自我介绍喵\ncn：鸠   08年｜性别女｜infp-t｜抑郁｜焦虑｜💊🩸\n是bsd太宰治爱情向梦女｜超天酱亲情向梦女♡ \n喜欢的角色、阿贝多、狛枝凪斗、七海千秋、东云绘名、晓山瑞希……\n喜欢打音游和听术曲！舞萌、phigros、世界计划\n感谢观看…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1210,
+        "media_key": "3_2117213223208271872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHaNYMWwAA_Oav.jpg",
+        "width": 1210
+      },
+      {
+        "height": 1091,
+        "media_key": "3_2117213238060351488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHaOPhXgAAdYEP.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2117213251377270784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHaPBIXkAAAgu-.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2920,
+        "media_key": "3_2117213264106975233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHaPwjXcAEp-rk.jpg",
+        "width": 2168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2117519545414144101",
+        "created_at": "2026-11-03T07:29:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T08:29:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117519545414144101"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1908485213325582337",
+              "start": 3,
+              "username": "qi06190610"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117519545414144101",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117213285586018810",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qi06190610: 自我介绍喵\ncn：鸠   08年｜性别女｜infp-t｜抑郁｜焦虑｜💊🩸\n是bsd太宰治爱情向梦女｜超天酱亲情向梦女♡ \n喜欢的角色、阿贝多、狛枝凪斗、七海千秋、东云绘名、晓山瑞希……\n喜欢打音游和听术曲！舞萌、phigros、世界计划\n感谢观看…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117213223208271872",
+            "3_2117213238060351488",
+            "3_2117213251377270784",
+            "3_2117213264106975233"
+          ]
+        },
+        "author_id": "1908485213325582337",
+        "conversation_id": "2117213285586018810",
+        "created_at": "2026-11-02T11:12:37.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:12:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117213285586018810"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Vtj1ObBYWO",
+              "end": 178,
+              "expanded_url": "https://x.com/qi06190610/status/2117213285586018810/photo/1",
+              "media_key": "3_2117213223208271872",
+              "start": 155,
+              "url": "https://t.co/Vtj1ObBYWO"
+            },
+            {
+              "display_url": "pic.x.com/Vtj1ObBYWO",
+              "end": 178,
+              "expanded_url": "https://x.com/qi06190610/status/2117213285586018810/photo/1",
+              "media_key": "3_2117213238060351488",
+              "start": 155,
+              "url": "https://t.co/Vtj1ObBYWO"
+            },
+            {
+              "display_url": "pic.x.com/Vtj1ObBYWO",
+              "end": 178,
+              "expanded_url": "https://x.com/qi06190610/status/2117213285586018810/photo/1",
+              "media_key": "3_2117213251377270784",
+              "start": 155,
+              "url": "https://t.co/Vtj1ObBYWO"
+            },
+            {
+              "display_url": "pic.x.com/Vtj1ObBYWO",
+              "end": 178,
+              "expanded_url": "https://x.com/qi06190610/status/2117213285586018810/photo/1",
+              "media_key": "3_2117213264106975233",
+              "start": 155,
+              "url": "https://t.co/Vtj1ObBYWO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117213285586018810",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117213223208271872"
+          },
+          {
+            "media_key": "3_2117213238060351488"
+          },
+          {
+            "media_key": "3_2117213251377270784"
+          },
+          {
+            "media_key": "3_2117213264106975233"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1299,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "自我介绍喵\ncn：鸠   08年｜性别女｜infp-t｜抑郁｜焦虑｜💊🩸\n是bsd太宰治爱情向梦女｜超天酱亲情向梦女♡ \n喜欢的角色、阿贝多、狛枝凪斗、七海千秋、东云绘名、晓山瑞希……\n喜欢打音游和听术曲！舞萌、phigros、世界计划\n感谢观看呀……以下是我的梦图 白毛是我的自设 请自行避雷喵w感谢大家！ https://t.co/Vtj1ObBYWO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117519545414144101",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 542,
+          "following_count": 1024,
+          "like_count": 12242,
+          "listed_count": 2,
+          "media_count": 446,
+          "tweet_count": 3010
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "欢迎互fo但只回同类会查成分喵\n💊🩸bsd太宰爱情向梦女、超天酱亲情向梦女 不拒一切 偶尔发一些梦向\n合法用药 不卖药 没有渠道去派出所自提去",
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "距离你500m",
+        "most_recent_tweet_id": "2117519449410724258",
+        "name": "鸠",
+        "pinned_tweet_id": "2117213285586018810",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1793423334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115277692753092608/B0S_9Q5v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 295,
+          "like_count": 1928,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 411
+        },
+        "url": "",
+        "username": "qi06190610",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

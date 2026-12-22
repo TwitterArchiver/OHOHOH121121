@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2116580365112693028",
+    "created_at": "2026-10-31T17:17:37.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T18:17:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116580365112693028"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2116580365112693028",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "君清的cp磕点就在于他们之间的“爱”啊\n他们的感情无需要世俗定义上的情侣，夫妻这种身份的，就拿老君来说吧，只要清凝开心，他什么都可以做。而清凝是“相信，爱”等等的\n他们之间的感情不能用情侣这个感情去定义他们的，复杂情感全部聚集在一起怎么能用世俗定义去定义他们呢\n感觉像是酷儿柏拉图关系呱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2116580365112693028",
+        "created_at": "2026-10-31T17:17:37.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T18:17:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116580365112693028"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116580365112693028",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "君清的cp磕点就在于他们之间的“爱”啊\n他们的感情无需要世俗定义上的情侣，夫妻这种身份的，就拿老君来说吧，只要清凝开心，他什么都可以做。而清凝是“相信，爱”等等的\n他们之间的感情不能用情侣这个感情去定义他们的，复杂情感全部聚集在一起怎么能用世俗定义去定义他们呢\n感觉像是酷儿柏拉图关系呱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116580365112693028",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 1021,
+          "like_count": 12229,
+          "listed_count": 2,
+          "media_count": 440,
+          "tweet_count": 2991
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

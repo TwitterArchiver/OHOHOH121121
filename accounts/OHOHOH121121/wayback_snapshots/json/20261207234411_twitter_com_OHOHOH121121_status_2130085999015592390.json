@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2130085999015592390",
+    "created_at": "2026-12-07T23:44:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T00:44:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130085999015592390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2115332045924978688",
+          "start": 3,
+          "username": "ichido250"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130085999015592390",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129994625670926693",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ichido250: ……一些只敢在外网发的话（）虽然搞同人初心真的是为爱发电，可是不可否认很多画师就是因为搞同人获得了关注从而获得了名利啊。搞一个自带大热度的IP，再加上卓越的画技，然后就能在网上获得人气成为red，最终能获得商稿邀请，画集出版，官方合作……完全就是大…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2130085999015592390",
+        "created_at": "2026-12-07T23:44:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T00:44:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130085999015592390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2115332045924978688",
+              "start": 3,
+              "username": "ichido250"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130085999015592390",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129994625670926693",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ichido250: ……一些只敢在外网发的话（）虽然搞同人初心真的是为爱发电，可是不可否认很多画师就是因为搞同人获得了关注从而获得了名利啊。搞一个自带大热度的IP，再加上卓越的画技，然后就能在网上获得人气成为red，最终能获得商稿邀请，画集出版，官方合作……完全就是大…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115332045924978688",
+        "conversation_id": "2129994625670926693",
+        "created_at": "2026-12-07T17:41:06.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T18:41:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129994625670926693"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129994625670926693",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 10676,
+          "like_count": 243,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "……一些只敢在外网发的话（）虽然搞同人初心真的是为爱发电，可是不可否认很多画师就是因为搞同人获得了关注从而获得了名利啊。搞一个自带大热度的IP，再加上卓越的画技，然后就能在网上获得人气成为red，最终能获得商稿邀请，画集出版，官方合作……完全就是大明星啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130085999015592390",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 1094,
+          "like_count": 13411,
+          "listed_count": 2,
+          "media_count": 526,
+          "tweet_count": 3398
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T06:39:21.000Z",
+        "description": "喜欢画画，更喜欢画漫画，想成为一名漫画家，会绘制一些同人作品。喜欢BradPitt和Queen！\n我喜欢所有的配对。其中最爱的是#froger",
+        "id": "2115332045924978688",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2130002516243034278",
+        "name": "一东的自觉",
+        "pinned_tweet_id": "2115639967250870759",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115332045924978688/1793717481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115332757325029377/NP4zzfmB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 104,
+          "like_count": 610,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 338
+        },
+        "url": "",
+        "username": "ichido250",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

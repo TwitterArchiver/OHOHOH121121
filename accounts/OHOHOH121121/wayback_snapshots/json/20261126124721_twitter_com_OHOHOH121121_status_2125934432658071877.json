@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2125934432658071877",
+    "created_at": "2026-11-26T12:47:21.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T13:47:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125934432658071877"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1537743878886932481",
+          "start": 3,
+          "username": "midlandpotato"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125934432658071877",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12537
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125525959415603528",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @midlandpotato: Педофилия - наимерзейшее явление вне зависимости от пола"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2125934432658071877",
+        "created_at": "2026-11-26T12:47:21.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:47:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125934432658071877"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1537743878886932481",
+              "start": 3,
+              "username": "midlandpotato"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125934432658071877",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12537
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125525959415603528",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @midlandpotato: Педофилия - наимерзейшее явление вне зависимости от пола"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1537743878886932481",
+        "conversation_id": "2125525959415603528",
+        "created_at": "2026-11-25T09:44:13.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:44:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125525959415603528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ShitpostGate/s…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/ShitpostGate/status/2125446575577342398",
+              "start": 57,
+              "url": "https://t.co/q4DVoTLq8r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125525959415603528",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2220,
+          "impression_count": 657820,
+          "like_count": 108778,
+          "quote_count": 42,
+          "reply_count": 186,
+          "retweet_count": 12537
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125446575577342398",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Педофилия - наимерзейшее явление вне зависимости от пола https://t.co/q4DVoTLq8r"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125934432658071877",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 1088,
+          "like_count": 12810,
+          "listed_count": 2,
+          "media_count": 493,
+          "tweet_count": 3275
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-17T10:28:13.000Z",
+        "description": "✨️21 lvl✨️она/он/пох⚕️ Студент-медик, фотограф, голубиный родитель №1✨️\nBerserk//F&H//AOT//Mass Effect//Star Wars🖤\nГриффит: @Merchik1627\nневзаим",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 124,
+                "username": "Merchik1627"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/12_34_56_78.91…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/12_34_56_78.910?igsh=MWV5a3IxZTY2bnRubQ==",
+                "start": 0,
+                "url": "https://t.co/5SoEf4jG5H"
+              }
+            ]
+          }
+        },
+        "id": "1537743878886932481",
+        "is_identity_verified": false,
+        "location": "Midland",
+        "most_recent_tweet_id": "2125933380160143501",
+        "name": "𒉭🗡Мідландская бульбачка",
+        "pinned_tweet_id": "2053874666163343669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1537743878886932481/1783099611",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084333635667173377/qiS9qPSh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 468,
+          "following_count": 223,
+          "like_count": 73517,
+          "listed_count": 6,
+          "media_count": 1613,
+          "tweet_count": 13261
+        },
+        "url": "https://t.co/5SoEf4jG5H",
+        "username": "midlandpotato",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

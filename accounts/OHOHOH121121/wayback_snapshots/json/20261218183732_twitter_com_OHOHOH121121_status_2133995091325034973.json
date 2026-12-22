@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2133935255413207232",
+    "created_at": "2026-12-18T18:37:32.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T19:37:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133995091325034973"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1476619886805852161",
+          "start": 0,
+          "username": "Altoria_Yang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133995091325034973",
+    "in_reply_to_user_id": "1476619886805852161",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133994280272421195",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Altoria_Yang 我买了omori！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2133935255413207232",
+        "created_at": "2026-12-18T18:37:32.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T19:37:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133995091325034973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1476619886805852161",
+              "start": 0,
+              "username": "Altoria_Yang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133995091325034973",
+        "in_reply_to_user_id": "1476619886805852161",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133994280272421195",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Altoria_Yang 我买了omori！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476619886805852161",
+        "conversation_id": "2133935255413207232",
+        "created_at": "2026-12-18T18:34:18.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T19:34:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133994280272421195"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2026259002813005824",
+              "start": 0,
+              "username": "OHOHOH121121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133994280272421195",
+        "in_reply_to_user_id": "2026259002813005824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133935255413207232",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OHOHOH121121 我买了饥荒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133995091325034973",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 648,
+          "following_count": 1159,
+          "like_count": 14133,
+          "listed_count": 2,
+          "media_count": 576,
+          "tweet_count": 3580
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T18:23:21.000Z",
+        "description": "可以叫我A，业余哲学、精神分析研究，💊已是过去式，我姑且算个积极的精神病，06，希望我们都能在边界里存活下来\n对这些碎碎念感兴趣的话就来私信找我聊天吧\n互fo",
+        "id": "1476619886805852161",
+        "is_identity_verified": false,
+        "location": "Encore",
+        "most_recent_tweet_id": "2133994420441894921",
+        "name": "Altoria_Y",
+        "pinned_tweet_id": "2128473543679856735",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476619886805852161/1794451433",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120708972030328832/NLd6fWYe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 75,
+          "like_count": 397,
+          "listed_count": 2,
+          "media_count": 28,
+          "tweet_count": 261
+        },
+        "url": "",
+        "username": "Altoria_Yang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

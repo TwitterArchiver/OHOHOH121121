@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2128401472899727695",
+    "created_at": "2026-12-03T08:10:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T09:10:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128401472899727695"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2065049001528025088",
+          "start": 3,
+          "username": "ovocutey"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128401472899727695",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127945152136359999",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovocutey: 正常中国男性还是很多的，但是经不起这么多畜牲一直败坏整体名声和风气，男性也会遭遇男性的强奸和侵犯。学生时代，男生寝室里的霸凌小群体是真的会打架杀人，男生群体里的孤立更隐形更暴力，一个男人不允许爱干净有礼貌说话温和有礼貌不然就会称作娘炮，没有男人味没有…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2128401472899727695",
+        "created_at": "2026-12-03T08:10:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128401472899727695"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2065049001528025088",
+              "start": 3,
+              "username": "ovocutey"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128401472899727695",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127945152136359999",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovocutey: 正常中国男性还是很多的，但是经不起这么多畜牲一直败坏整体名声和风气，男性也会遭遇男性的强奸和侵犯。学生时代，男生寝室里的霸凌小群体是真的会打架杀人，男生群体里的孤立更隐形更暴力，一个男人不允许爱干净有礼貌说话温和有礼貌不然就会称作娘炮，没有男人味没有…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065049001528025088",
+        "conversation_id": "2127945152136359999",
+        "created_at": "2026-12-02T01:57:14.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:57:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127945152136359999"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127945152136359999",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "正常中国男性还是很多的，但是经不起这么多畜牲一直败坏整体名声和风气，男性也会遭遇男性的强奸和侵犯。学生时代，男生寝室里的霸凌小群体是真的会打架杀人，男生群体里的孤立更隐形更暴力，一个男人不允许爱干净有礼貌说话温和有礼貌不然就会称作娘炮，没有男人味没有男子气概。现在男人的大男子主义也完全跟过去的不一样了，过去的大男子主义是养家糊口扛起责任，现在的大男子主义完全是霸道蛮横不讲理，得惯着养着还得哄着开心他才可以心里面高你一等的和你讲话，大孙子主义。大孙子谈到恋爱的就会叫女生妈妈姐姐各种撒娇享受被照顾的感觉，大孙子谈不到恋爱的就会变成网上喷粪的巨婴男宝，好像全世界女人都欠他们一样，女人干什么都是特权女人要什么都是想踩他们男人一头，像是没长大的小孩一样不讲理的认为全世界都会像他妈一样惯着他随地撒尿，于是他们就像现在这样，随地喷粪或者随地杀人，总觉得社会也该像他妈一样被他吸血压榨。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 9932,
+          "like_count": 224,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "正常中国男性还是很多的，但是经不起这么多畜牲一直败坏整体名声和风气，男性也会遭遇男性的强奸和侵犯。学生时代，男生寝室里的霸凌小群体是真的会打架杀人，男生群体里的孤立更隐形更暴力，一个男人不允许爱干净有礼貌说话温和有礼貌不然就会称作娘炮，没有男人味没有男子气概。现在男人的大男子主义"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128401472899727695",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 608,
+          "following_count": 1097,
+          "like_count": 13274,
+          "listed_count": 2,
+          "media_count": 512,
+          "tweet_count": 3355
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T12:31:14.000Z",
+        "description": "社会观察/女性主义/个人成长/两性关系/段子手/奶家人  蓝v卢关\n谢谢你的喜欢和关注 祝你天天开心",
+        "id": "2065049001528025088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128401398140432641",
+        "name": "优乐美",
+        "pinned_tweet_id": "2128253712271610148",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065049001528025088/1789467388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119727993618829312/SPvWGaw2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6436,
+          "following_count": 1844,
+          "like_count": 12533,
+          "listed_count": 8,
+          "media_count": 1519,
+          "tweet_count": 10186
+        },
+        "url": "",
+        "username": "ovocutey",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

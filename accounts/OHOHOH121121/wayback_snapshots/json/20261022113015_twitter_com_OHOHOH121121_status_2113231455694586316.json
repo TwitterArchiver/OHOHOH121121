@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2113231455694586316",
+    "created_at": "2026-10-22T11:30:15.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T12:30:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113231455694586316"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1334447535113424900",
+          "start": 3,
+          "username": "cllllllljy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113231455694586316",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112955160905584815",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cllllllljy: 如果要聊黄色请一开始就聊黄色，先讲一些可爱的话题聊的好好的后面又突然聊骚好恶心好恐怖，像泰迪熊突然长了几把"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2113231455694586316",
+        "created_at": "2026-10-22T11:30:15.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:30:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113231455694586316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1334447535113424900",
+              "start": 3,
+              "username": "cllllllljy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113231455694586316",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112955160905584815",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cllllllljy: 如果要聊黄色请一开始就聊黄色，先讲一些可爱的话题聊的好好的后面又突然聊骚好恶心好恐怖，像泰迪熊突然长了几把"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1334447535113424900",
+        "conversation_id": "2112955160905584815",
+        "created_at": "2026-10-21T17:12:21.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T18:12:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112955160905584815"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112955160905584815",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7848,
+          "like_count": 307,
+          "quote_count": 2,
+          "reply_count": 21,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "如果要聊黄色请一开始就聊黄色，先讲一些可爱的话题聊的好好的后面又突然聊骚好恶心好恐怖，像泰迪熊突然长了几把"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113231455694586316",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 515,
+          "following_count": 989,
+          "like_count": 11866,
+          "listed_count": 2,
+          "media_count": 410,
+          "tweet_count": 2878
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-03T10:41:14.000Z",
+        "description": "爱看大奶/强制爱/体型差/\n小狗（指犬科犬属四足哺乳动物）/可以叫我大富翁🌝\n匿名提问箱https://t.co/fl8vvbdIpw",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/177536",
+                "end": 67,
+                "expanded_url": "https://ngl.link/177536",
+                "start": 44,
+                "url": "https://t.co/fl8vvbdIpw"
+              }
+            ]
+          }
+        },
+        "id": "1334447535113424900",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113138979298292062",
+        "name": "做一位平凡的亿万富翁",
+        "pinned_tweet_id": "2107887036325941480",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1334447535113424900/1731746982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1857707440936009728/LpZvoVV0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1508,
+          "following_count": 164,
+          "like_count": 1718,
+          "listed_count": 3,
+          "media_count": 207,
+          "tweet_count": 4562
+        },
+        "url": "",
+        "username": "cllllllljy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

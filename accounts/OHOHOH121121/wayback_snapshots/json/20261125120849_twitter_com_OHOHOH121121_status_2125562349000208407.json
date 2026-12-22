@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2125562349000208407",
+    "created_at": "2026-11-25T12:08:49.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T13:08:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125562349000208407"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Ale777kashtwt/…",
+          "end": 118,
+          "expanded_url": "https://twitter.com/Ale777kashtwt/status/2125146561848156490",
+          "start": 95,
+          "url": "https://t.co/VdbZPFJc6c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125562349000208407",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125146561848156490",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个标有马来西亚皇家关税局的的标志。\n这个是给了税的烟吧，上面有标。有标代表给了税务了吧。真的是飞叶子的标早已经说大麻在马来西亚合法了笑死。\n真的飞叶子的话早都变成泰国了。说谎也不打草稿。 https://t.co/VdbZPFJc6c"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2125146514733539328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4JfuJaIAAcHZv.jpg",
+        "width": 3060
+      },
+      {
+        "height": 4080,
+        "media_key": "3_2125146545138159616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4Jhfab0AAS8OE.jpg",
+        "width": 3060
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2125562349000208407",
+        "created_at": "2026-11-25T12:08:49.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:08:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125562349000208407"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Ale777kashtwt/…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/Ale777kashtwt/status/2125146561848156490",
+              "start": 95,
+              "url": "https://t.co/VdbZPFJc6c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125562349000208407",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125146561848156490",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个标有马来西亚皇家关税局的的标志。\n这个是给了税的烟吧，上面有标。有标代表给了税务了吧。真的是飞叶子的标早已经说大麻在马来西亚合法了笑死。\n真的飞叶子的话早都变成泰国了。说谎也不打草稿。 https://t.co/VdbZPFJc6c"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125146514733539328",
+            "3_2125146545138159616"
+          ]
+        },
+        "author_id": "2118326221503332352",
+        "conversation_id": "2125146561848156490",
+        "created_at": "2026-11-24T08:36:38.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:36:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125146561848156490"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EhPAxPo2z4",
+              "end": 40,
+              "expanded_url": "https://x.com/Ale777kashtwt/status/2125146561848156490/photo/1",
+              "media_key": "3_2125146514733539328",
+              "start": 17,
+              "url": "https://t.co/EhPAxPo2z4"
+            },
+            {
+              "display_url": "pic.x.com/EhPAxPo2z4",
+              "end": 40,
+              "expanded_url": "https://x.com/Ale777kashtwt/status/2125146561848156490/photo/2",
+              "media_key": "3_2125146545138159616",
+              "start": 17,
+              "url": "https://t.co/EhPAxPo2z4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125146561848156490",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125146514733539328"
+          },
+          {
+            "media_key": "3_2125146545138159616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 121797,
+          "like_count": 330,
+          "quote_count": 3,
+          "reply_count": 57,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "喜报我从大马成功走私叶子烟回来。 https://t.co/EhPAxPo2z4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125562349000208407",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 1085,
+          "like_count": 12758,
+          "listed_count": 2,
+          "media_count": 490,
+          "tweet_count": 3263
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-05T12:56:52.000Z",
+        "description": "I stood for the church of Genxsis\nYes im back priv @alekaofshtwt\n♱ 19 ♱ Ana+ sh+drug abuse♱ gw: 47 kg cw:52kg\nemokid+rnr diehard",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 51,
+                "username": "alekaofshtwt"
+              }
+            ]
+          }
+        },
+        "id": "2118326221503332352",
+        "is_identity_verified": false,
+        "location": "bmi:18",
+        "most_recent_tweet_id": "2125545590184616130",
+        "name": "Olisykes of shedrtwt",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118326221503332352/1793885235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118334084892286977/Jc5DM8M3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 30,
+          "like_count": 97,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 80
+        },
+        "url": "",
+        "username": "Ale777kashtwt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

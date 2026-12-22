@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2118956427566022941",
+    "created_at": "2026-11-07T15:21:59.000Z",
+    "display_text_range": [
+      10,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T16:21:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119087978735870209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "381370863",
+          "start": 0,
+          "username": "realYZGT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119087978735870209",
+    "in_reply_to_user_id": "381370863",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118956427566022941",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@realYZGT 很不错的...！但是学到后面一定要用颜色来画画不然只会黑白和画线稿就很痛苦了。（来自颜色苦手的建议）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2118956389561446400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgLnA5asAA9zCg.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2118956389544665088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgLnA1aoAAjP_N.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2118956389611769856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgLnBFakAAl9t7.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118956389599236097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgLnBCbUAEnFnL.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2118956427566022941",
+        "created_at": "2026-11-07T15:21:59.000Z",
+        "display_text_range": [
+          10,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T16:21:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119087978735870209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "381370863",
+              "start": 0,
+              "username": "realYZGT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119087978735870209",
+        "in_reply_to_user_id": "381370863",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118956427566022941",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@realYZGT 很不错的...！但是学到后面一定要用颜色来画画不然只会黑白和画线稿就很痛苦了。（来自颜色苦手的建议）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118956389561446400",
+            "3_2118956389544665088",
+            "3_2118956389611769856",
+            "3_2118956389599236097"
+          ]
+        },
+        "author_id": "381370863",
+        "conversation_id": "2118956427566022941",
+        "created_at": "2026-11-07T06:39:15.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T07:39:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118956427566022941"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GEJgElAbn9",
+              "end": 151,
+              "expanded_url": "https://x.com/realYZGT/status/2118956427566022941/photo/1",
+              "media_key": "3_2118956389561446400",
+              "start": 128,
+              "url": "https://t.co/GEJgElAbn9"
+            },
+            {
+              "display_url": "pic.x.com/GEJgElAbn9",
+              "end": 151,
+              "expanded_url": "https://x.com/realYZGT/status/2118956427566022941/photo/1",
+              "media_key": "3_2118956389544665088",
+              "start": 128,
+              "url": "https://t.co/GEJgElAbn9"
+            },
+            {
+              "display_url": "pic.x.com/GEJgElAbn9",
+              "end": 151,
+              "expanded_url": "https://x.com/realYZGT/status/2118956427566022941/photo/1",
+              "media_key": "3_2118956389611769856",
+              "start": 128,
+              "url": "https://t.co/GEJgElAbn9"
+            },
+            {
+              "display_url": "pic.x.com/GEJgElAbn9",
+              "end": 151,
+              "expanded_url": "https://x.com/realYZGT/status/2118956427566022941/photo/1",
+              "media_key": "3_2118956389599236097",
+              "start": 128,
+              "url": "https://t.co/GEJgElAbn9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118956427566022941",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118956389561446400"
+          },
+          {
+            "media_key": "3_2118956389544665088"
+          },
+          {
+            "media_key": "3_2118956389611769856"
+          },
+          {
+            "media_key": "3_2118956389599236097"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 10736,
+          "like_count": 200,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天做志愿者时遇到一个初二的小男孩，特别喜欢画画\n他说自学画画还不到半年，都是在网上找视频学的，我觉得已经画得挺好了。但家里人不支持，只希望他好好读书，可他成绩也不太理想\n他希望我能把作品发出来，想请懂画画的朋友帮忙点评一下，看看他有没有继续学画画的潜力 https://t.co/GEJgElAbn9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119087978735870209",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 1060,
+          "like_count": 12402,
+          "listed_count": 2,
+          "media_count": 460,
+          "tweet_count": 3112
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-28T06:30:30.000Z",
+        "description": "人在霓虹，刚下飞机/互联网冲浪手",
+        "id": "381370863",
+        "is_identity_verified": false,
+        "location": "神奈川沖",
+        "most_recent_tweet_id": "2119079083770585308",
+        "name": "魚子罐頭鱻🍙",
+        "pinned_tweet_id": "1703719243525894422",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/381370863/1686788858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1568622934348152833/DR3XqDA0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5145,
+          "following_count": 1247,
+          "like_count": 48629,
+          "listed_count": 43,
+          "media_count": 1407,
+          "tweet_count": 16227
+        },
+        "url": "",
+        "username": "realYZGT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

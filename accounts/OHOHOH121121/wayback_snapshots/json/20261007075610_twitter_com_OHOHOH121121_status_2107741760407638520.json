@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2107528923726655497",
+    "created_at": "2026-10-07T07:56:10.000Z",
+    "display_text_range": [
+      12,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T08:56:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107741760407638520"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2102578115113365506",
+          "start": 0,
+          "username": "Anyhowyyc3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107741760407638520",
+    "in_reply_to_user_id": "2102578115113365506",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107528923726655497",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anyhowyyc3 刻薄是因为是真的毫无改变，嘴上说着改变但还是继续od，继续zc，继续颓废，如果要用“我发帖就是在进行求助了”那证明了还是有活动能力的，但还是继续这样下去。\n改变这东西并不是基于我们脑中，而是要现实行动出来的。不去行动那里来的改变呢。\n有点可悲欸。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2107528923726655497",
+        "created_at": "2026-10-07T07:56:10.000Z",
+        "display_text_range": [
+          12,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T08:56:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107741760407638520"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2102578115113365506",
+              "start": 0,
+              "username": "Anyhowyyc3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107741760407638520",
+        "in_reply_to_user_id": "2102578115113365506",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107528923726655497",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anyhowyyc3 刻薄是因为是真的毫无改变，嘴上说着改变但还是继续od，继续zc，继续颓废，如果要用“我发帖就是在进行求助了”那证明了还是有活动能力的，但还是继续这样下去。\n改变这东西并不是基于我们脑中，而是要现实行动出来的。不去行动那里来的改变呢。\n有点可悲欸。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102578115113365506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2107528923726655497",
+        "created_at": "2026-10-06T17:50:26.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T18:50:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107528923726655497"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107528923726655497",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 30420,
+          "like_count": 1545,
+          "quote_count": 13,
+          "reply_count": 102,
+          "retweet_count": 190
+        },
+        "reply_settings": "everyone",
+        "text": "健全人是我这辈子见过最刻薄的群体了，自己家庭美满身心健康就去攻击那群生病的可爱女孩男孩们，自己健康就不允许有懦弱的人吗？不是所有人都和你一样健康呀。还有明明自己以前也生过病或者正在生病但是没严重到去自残的人，明明自己也经历过或正在经历，为什么要这么刻薄？你们太坏了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107741760407638520",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 513,
+          "following_count": 981,
+          "like_count": 11410,
+          "listed_count": 2,
+          "media_count": 375,
+          "tweet_count": 2758
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T01:58:10.000Z",
+        "description": "当朋友圈发，说话很难听，爱看看不爱看滚",
+        "id": "2102578115113365506",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107727556828922278",
+        "name": "坏死药💊",
+        "pinned_tweet_id": "2104706726935044108",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102578115113365506/1790626824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104657056477163520/4HE61g9y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103,
+          "following_count": 7,
+          "like_count": 188,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 154
+        },
+        "url": "",
+        "username": "Anyhowyyc3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

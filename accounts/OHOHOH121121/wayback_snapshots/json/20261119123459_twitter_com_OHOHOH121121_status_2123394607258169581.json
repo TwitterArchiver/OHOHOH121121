@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2123394607258169581",
+    "created_at": "2026-11-19T12:34:59.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T13:34:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123394607258169581"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1824740901559951360",
+          "start": 3,
+          "username": "ventrgg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123394607258169581",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122896064718291001",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ventrgg: 非常反感那种“200块带你体验精神小伙小妹/亚文化/少萝高街帝等等的一天”，还有拿着采访精神病人的名义实际上就是猎奇心态的，用精神病人的痛去给自己付费视频打榜。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2123394607258169581",
+        "created_at": "2026-11-19T12:34:59.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:34:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123394607258169581"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1824740901559951360",
+              "start": 3,
+              "username": "ventrgg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123394607258169581",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122896064718291001",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ventrgg: 非常反感那种“200块带你体验精神小伙小妹/亚文化/少萝高街帝等等的一天”，还有拿着采访精神病人的名义实际上就是猎奇心态的，用精神病人的痛去给自己付费视频打榜。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1824740901559951360",
+        "conversation_id": "2122896064718291001",
+        "created_at": "2026-11-18T03:33:57.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:33:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122896064718291001"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122896064718291001",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 25001,
+          "like_count": 1106,
+          "quote_count": 1,
+          "reply_count": 20,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "非常反感那种“200块带你体验精神小伙小妹/亚文化/少萝高街帝等等的一天”，还有拿着采访精神病人的名义实际上就是猎奇心态的，用精神病人的痛去给自己付费视频打榜。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123394607258169581",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 1084,
+          "like_count": 12654,
+          "listed_count": 2,
+          "media_count": 479,
+          "tweet_count": 3206
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-17T09:31:57.000Z",
+        "description": "徐王之女爱割手☺️日中混血\n不跟主页全是网黄的人互关😡",
+        "id": "1824740901559951360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123385135089451060",
+        "name": "溶ける8964",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824740901559951360/1792846216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122834121089232896/_ktSp9rQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 548,
+          "following_count": 259,
+          "like_count": 13718,
+          "listed_count": 2,
+          "media_count": 209,
+          "tweet_count": 938
+        },
+        "url": "",
+        "username": "ventrgg",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

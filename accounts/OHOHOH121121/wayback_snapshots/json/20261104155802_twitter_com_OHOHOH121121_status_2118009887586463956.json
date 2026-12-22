@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2117977558243512510",
+    "created_at": "2026-11-04T15:58:02.000Z",
+    "display_text_range": [
+      14,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T16:58:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118009887586463956"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1678100718438449152",
+          "start": 0,
+          "username": "jinqianhanji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118009887586463956",
+    "in_reply_to_user_id": "1678100718438449152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117977558243512510",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jinqianhanji 退一下老母找我做一些事情呱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2117977558243512510",
+        "created_at": "2026-11-04T15:58:02.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T16:58:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118009887586463956"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1678100718438449152",
+              "start": 0,
+              "username": "jinqianhanji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118009887586463956",
+        "in_reply_to_user_id": "1678100718438449152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117977558243512510",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jinqianhanji 退一下老母找我做一些事情呱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1678100718438449152",
+        "conversation_id": "2117977558243512510",
+        "created_at": "2026-11-04T13:49:34.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:49:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117977558243512510"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "狂気电波精神病's Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1EmWL…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1EmWLQjZJeMOvR",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2117977560302895104/G1IINis9?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117977560302895104/G1IINis9?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 相思樹與蟾蜍的世界到底在哪裡？ / X",
+              "unwound_url": "https://x.com/i/spaces/1EmWLQjZJeMOvR",
+              "url": "https://t.co/Q858qbRAhF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117977558243512510",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 283,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/Q858qbRAhF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118009887586463956",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 555,
+          "following_count": 1050,
+          "like_count": 12293,
+          "listed_count": 2,
+          "media_count": 450,
+          "tweet_count": 3053
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-09T17:56:24.000Z",
+        "description": "るるじばここび、生活が気持ち",
+        "id": "1678100718438449152",
+        "is_identity_verified": false,
+        "location": "新大東亞共榮圈大中華帝國",
+        "most_recent_tweet_id": "2118009377194226049",
+        "name": "狂気电波精神病",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1678100718438449152/1753966701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099395002032082944/kNlF44OK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 544,
+          "following_count": 515,
+          "like_count": 16782,
+          "listed_count": 0,
+          "media_count": 145,
+          "tweet_count": 1450
+        },
+        "url": "",
+        "username": "jinqianhanji",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

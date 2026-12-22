@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2114421436706402659",
+    "created_at": "2026-10-25T18:18:49.000Z",
+    "display_text_range": [
+      0,
+      129
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T19:18:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114421436706402659"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2112966546549272576",
+          "start": 3,
+          "username": "kawaii11189"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114421436706402659",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113753953498493312",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kawaii11189: 置顶🔝or自介\n叫我米娜子就好 坐标浙江\n08/女/已成年/身高体重/162.96\nod🈹餐券一体机/画画oc同人女\n二三次都粘点！接线下陪玩 可以4️⃣\n这里裸/血都会有一点的TT\n想和我玩可以扩列呀...！\n互关互推dd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2114421436706402659",
+        "created_at": "2026-10-25T18:18:49.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:18:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114421436706402659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2112966546549272576",
+              "start": 3,
+              "username": "kawaii11189"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114421436706402659",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113753953498493312",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kawaii11189: 置顶🔝or自介\n叫我米娜子就好 坐标浙江\n08/女/已成年/身高体重/162.96\nod🈹餐券一体机/画画oc同人女\n二三次都粘点！接线下陪玩 可以4️⃣\n这里裸/血都会有一点的TT\n想和我玩可以扩列呀...！\n互关互推dd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112966546549272576",
+        "conversation_id": "2113753953498493312",
+        "created_at": "2026-10-23T22:06:28.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T23:06:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113753953498493312"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113753953498493312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 532,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "置顶🔝or自介\n叫我米娜子就好 坐标浙江\n08/女/已成年/身高体重/162.96\nod🈹餐券一体机/画画oc同人女\n二三次都粘点！接线下陪玩 可以4️⃣\n这里裸/血都会有一点的TT\n想和我玩可以扩列呀...！\n互关互推dd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114421436706402659",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 530,
+          "following_count": 1013,
+          "like_count": 12153,
+          "listed_count": 2,
+          "media_count": 424,
+          "tweet_count": 2952
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T17:59:27.000Z",
+        "description": "穿孔/药物滥用/慕残/贫乳\n高p线下查无此人。",
+        "id": "2112966546549272576",
+        "is_identity_verified": false,
+        "location": "化粪池",
+        "most_recent_tweet_id": "2114358955527020716",
+        "name": "kawaii*^_^*",
+        "pinned_tweet_id": "2113753953498493312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112966546549272576/1792607230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112967315042299904/zJLYXONO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 15,
+          "like_count": 31,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 12
+        },
+        "url": "",
+        "username": "kawaii11189",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

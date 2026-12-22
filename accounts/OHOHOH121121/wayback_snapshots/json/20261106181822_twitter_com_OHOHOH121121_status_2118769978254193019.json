@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118409342152069120"
+      ],
+      "media_source_tweet_id": [
+        "2118409350771278072"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2118769978254193019",
+    "created_at": "2026-11-06T18:18:22.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T19:18:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118769978254193019"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1519831364169875464",
+          "start": 3,
+          "username": "rickmartinss__"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/e1RWfwVjFI",
+          "end": 48,
+          "expanded_url": "https://x.com/rickmartinss__/status/2118409350771278072/photo/1",
+          "media_key": "3_2118409342152069120",
+          "start": 25,
+          "url": "https://t.co/e1RWfwVjFI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118769978254193019",
+    "lang": "it",
+    "media_metadata": [
+      {
+        "media_key": "3_2118409342152069120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1292
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118409350771278072",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rickmartinss__: Mano https://t.co/e1RWfwVjFI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1661,
+        "media_key": "3_2118409342152069120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYaEqfX0AAovOG.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118409342152069120"
+          ],
+          "media_source_tweet_id": [
+            "2118409350771278072"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2118769978254193019",
+        "created_at": "2026-11-06T18:18:22.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T19:18:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118769978254193019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1519831364169875464",
+              "start": 3,
+              "username": "rickmartinss__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/e1RWfwVjFI",
+              "end": 48,
+              "expanded_url": "https://x.com/rickmartinss__/status/2118409350771278072/photo/1",
+              "media_key": "3_2118409342152069120",
+              "start": 25,
+              "url": "https://t.co/e1RWfwVjFI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118769978254193019",
+        "lang": "it",
+        "media_metadata": [
+          {
+            "media_key": "3_2118409342152069120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1292
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118409350771278072",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rickmartinss__: Mano https://t.co/e1RWfwVjFI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118409342152069120"
+          ]
+        },
+        "author_id": "1519831364169875464",
+        "conversation_id": "2118409350771278072",
+        "created_at": "2026-11-05T18:25:22.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T19:25:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118409350771278072"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e1RWfwVjFI",
+              "end": 28,
+              "expanded_url": "https://x.com/rickmartinss__/status/2118409350771278072/photo/1",
+              "media_key": "3_2118409342152069120",
+              "start": 5,
+              "url": "https://t.co/e1RWfwVjFI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118409350771278072",
+        "lang": "it",
+        "media_metadata": [
+          {
+            "media_key": "3_2118409342152069120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 628,
+          "impression_count": 84245,
+          "like_count": 8082,
+          "quote_count": 36,
+          "reply_count": 48,
+          "retweet_count": 1292
+        },
+        "reply_settings": "everyone",
+        "text": "Mano https://t.co/e1RWfwVjFI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118769978254193019",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 575,
+          "following_count": 1061,
+          "like_count": 12389,
+          "listed_count": 2,
+          "media_count": 458,
+          "tweet_count": 3104
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-29T00:10:18.000Z",
+        "description": "ᡕᠵデᡁ᠊╾━ \n𝘥𝘳𝘪𝘯𝘬 𝘺𝘰𝘶𝘳 𝘣𝘭𝘰𝘰𝘥. 𝘈𝘯𝘥 𝘐 𝘦𝘢𝘵 𝘺𝘰𝘶𝘳 𝘴𝘬𝘪𝘯. 🩸\ntktk: @bunnyxell__\n       ✚  I feel so empty",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 56,
+                "username": "bunnyxell__"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "open.spotify.com/s/b3EH0uj",
+                "end": 23,
+                "expanded_url": "https://open.spotify.com/s/b3EH0uj",
+                "start": 0,
+                "url": "https://t.co/ruUPNyF2sA"
+              }
+            ]
+          }
+        },
+        "id": "1519831364169875464",
+        "is_identity_verified": false,
+        "location": "Bragança Paulista, Brasil",
+        "most_recent_tweet_id": "2118645454372033022",
+        "name": "ִֶָ𝒮𝓌ℯℯ𝓉𝒷ℯ𝓁𝓁 ⛧⃝ᴅᴇᴀᴛʜ ʙᴇᴅ",
+        "pinned_tweet_id": "2116770057745227997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519831364169875464/1764642505",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114940997683585024/QC453Qdb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 342,
+          "following_count": 641,
+          "like_count": 360,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 371
+        },
+        "url": "https://t.co/ruUPNyF2sA",
+        "username": "rickmartinss__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

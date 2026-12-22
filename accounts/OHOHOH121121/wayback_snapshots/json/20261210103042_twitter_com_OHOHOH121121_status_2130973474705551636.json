@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2130973474705551636",
+    "created_at": "2026-12-10T10:30:42.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T11:30:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130973474705551636"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1244543552652054528",
+          "start": 3,
+          "username": "Fisssh712"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130973474705551636",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130513700239163766",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Fisssh712: 会说出这种话的人最好真的把这种话奉为真理，离精神病越远越好。别自己主动凑上去想当救世主 不顾其意愿的输出一些毫无用处的脑残话，结果发现人家并没有按ta所想的改邪归正后，转头又开始背刺辱骂。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2130973474705551636",
+        "created_at": "2026-12-10T10:30:42.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T11:30:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130973474705551636"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1244543552652054528",
+              "start": 3,
+              "username": "Fisssh712"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130973474705551636",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130513700239163766",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Fisssh712: 会说出这种话的人最好真的把这种话奉为真理，离精神病越远越好。别自己主动凑上去想当救世主 不顾其意愿的输出一些毫无用处的脑残话，结果发现人家并没有按ta所想的改邪归正后，转头又开始背刺辱骂。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1244543552652054528",
+        "conversation_id": "2130513700239163766",
+        "created_at": "2026-12-09T04:03:43.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T05:03:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130513700239163766"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qaq_gako7/stat…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/qaq_gako7/status/2130229944001446292",
+              "start": 95,
+              "url": "https://t.co/KofirULW9b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130513700239163766",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 5001,
+          "like_count": 203,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130229944001446292",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "会说出这种话的人最好真的把这种话奉为真理，离精神病越远越好。别自己主动凑上去想当救世主 不顾其意愿的输出一些毫无用处的脑残话，结果发现人家并没有按ta所想的改邪归正后，转头又开始背刺辱骂。 https://t.co/KofirULW9b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130973474705551636",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 1095,
+          "like_count": 13424,
+          "listed_count": 2,
+          "media_count": 528,
+          "tweet_count": 3413
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-30T08:34:48.000Z",
+        "description": "🌱🍀🍃🌵💚\n备用@flyonfloor💚｜画@woyaosleep444💚｜好读友@Rfy1017💚｜好朋友@Acmduemsks💚",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 8,
+                "username": "flyonfloor"
+              },
+              {
+                "end": 36,
+                "start": 22,
+                "username": "woyaosleep444"
+              },
+              {
+                "end": 49,
+                "start": 41,
+                "username": "Rfy1017"
+              },
+              {
+                "end": 65,
+                "start": 54,
+                "username": "Acmduemsks"
+              }
+            ]
+          }
+        },
+        "id": "1244543552652054528",
+        "is_identity_verified": false,
+        "location": "不加墙内",
+        "most_recent_tweet_id": "2130960161791701326",
+        "name": "冰冷電子魚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1244543552652054528/1778293640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066084271341842432/5hKNs9Kr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5470,
+          "following_count": 559,
+          "like_count": 15503,
+          "listed_count": 10,
+          "media_count": 969,
+          "tweet_count": 14695
+        },
+        "url": "",
+        "username": "Fisssh712",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

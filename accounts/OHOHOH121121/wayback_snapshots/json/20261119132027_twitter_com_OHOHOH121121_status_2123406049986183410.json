@@ -1,0 +1,390 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123400856720814080",
+        "3_2123400867345039360"
+      ],
+      "media_source_tweet_id": [
+        "2123400874907341057",
+        "2123400874907341057"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123406049986183410",
+    "created_at": "2026-11-19T13:20:27.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:20:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123406049986183410"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2054196065172344832",
+          "start": 3,
+          "username": "GptRainy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0HUGzbmOZj",
+          "end": 122,
+          "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/1",
+          "media_key": "3_2123400856720814080",
+          "start": 99,
+          "url": "https://t.co/0HUGzbmOZj"
+        },
+        {
+          "display_url": "pic.x.com/0HUGzbmOZj",
+          "end": 122,
+          "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/2",
+          "media_key": "3_2123400867345039360",
+          "start": 99,
+          "url": "https://t.co/0HUGzbmOZj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123406049986183410",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123400856720814080"
+      },
+      {
+        "media_key": "3_2123400867345039360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123400874907341057",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GptRainy: 济南的一位跨性别女性因为疾病导致的严重高血压（高压230/低压156）不得不住院治疗，但是出不起住院费以及房租。且面临花呗即将逾期的风险。请大家扩散一下❗这是她的收款码 https://t.co/0HUGzbmOZj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3424,
+        "media_key": "3_2123400856720814080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfV1DSasAAUjXn.jpg",
+        "width": 2187
+      },
+      {
+        "height": 1498,
+        "media_key": "3_2123400867345039360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfV1q3bgAA22BZ.jpg",
+        "width": 1879
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123400856720814080",
+            "3_2123400867345039360"
+          ],
+          "media_source_tweet_id": [
+            "2123400874907341057",
+            "2123400874907341057"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123406049986183410",
+        "created_at": "2026-11-19T13:20:27.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:20:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123406049986183410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2054196065172344832",
+              "start": 3,
+              "username": "GptRainy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0HUGzbmOZj",
+              "end": 122,
+              "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/1",
+              "media_key": "3_2123400856720814080",
+              "start": 99,
+              "url": "https://t.co/0HUGzbmOZj"
+            },
+            {
+              "display_url": "pic.x.com/0HUGzbmOZj",
+              "end": 122,
+              "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/2",
+              "media_key": "3_2123400867345039360",
+              "start": 99,
+              "url": "https://t.co/0HUGzbmOZj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123406049986183410",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123400856720814080"
+          },
+          {
+            "media_key": "3_2123400867345039360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123400874907341057",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GptRainy: 济南的一位跨性别女性因为疾病导致的严重高血压（高压230/低压156）不得不住院治疗，但是出不起住院费以及房租。且面临花呗即将逾期的风险。请大家扩散一下❗这是她的收款码 https://t.co/0HUGzbmOZj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123400856720814080",
+            "3_2123400867345039360"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123400874907341057",
+        "created_at": "2026-11-19T12:59:54.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:59:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123400874907341057"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0HUGzbmOZj",
+              "end": 108,
+              "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/1",
+              "media_key": "3_2123400856720814080",
+              "start": 85,
+              "url": "https://t.co/0HUGzbmOZj"
+            },
+            {
+              "display_url": "pic.x.com/0HUGzbmOZj",
+              "end": 108,
+              "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/2",
+              "media_key": "3_2123400867345039360",
+              "start": 85,
+              "url": "https://t.co/0HUGzbmOZj"
+            },
+            {
+              "display_url": "x.com/nakasekonanaho…",
+              "end": 132,
+              "expanded_url": "https://twitter.com/nakasekonanaho/status/2121178488833294634",
+              "start": 109,
+              "url": "https://t.co/jWQArM7PHr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123400874907341057",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123400856720814080"
+          },
+          {
+            "media_key": "3_2123400867345039360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 153,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121178488833294634",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "济南的一位跨性别女性因为疾病导致的严重高血压（高压230/低压156）不得不住院治疗，但是出不起住院费以及房租。且面临花呗即将逾期的风险。请大家扩散一下❗这是她的收款码 https://t.co/0HUGzbmOZj https://t.co/jWQArM7PHr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123406049986183410",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 593,
+          "following_count": 1088,
+          "like_count": 12668,
+          "listed_count": 2,
+          "media_count": 479,
+          "tweet_count": 3217
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2123401430962995696",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2620,
+          "following_count": 1162,
+          "like_count": 4634,
+          "listed_count": 3,
+          "media_count": 533,
+          "tweet_count": 2508
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

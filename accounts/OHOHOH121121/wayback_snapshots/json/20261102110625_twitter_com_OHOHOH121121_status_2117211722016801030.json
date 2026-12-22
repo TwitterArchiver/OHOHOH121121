@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2117211722016801030",
+    "created_at": "2026-11-02T11:06:25.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T12:06:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117211722016801030"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2102204360327671809",
+          "start": 3,
+          "username": "4nVi2ge7Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117211722016801030",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117156713749250455",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4nVi2ge7Y: 呀吼～&gt;⩊&lt;☆\n我建立了这个叫作草莓共和国的群组哦，没有事先通知就擅作主张先拉了一些人进去了抱歉抱歉呦～(๑⁃ ₃ ⁃๑)\n这个群组的成员都志愿成为我粉丝后援会的一员喔...？\n才没有呢！我开玩笑的啦(^_^;)…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2117211722016801030",
+        "created_at": "2026-11-02T11:06:25.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:06:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117211722016801030"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2102204360327671809",
+              "start": 3,
+              "username": "4nVi2ge7Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117211722016801030",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117156713749250455",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4nVi2ge7Y: 呀吼～&gt;⩊&lt;☆\n我建立了这个叫作草莓共和国的群组哦，没有事先通知就擅作主张先拉了一些人进去了抱歉抱歉呦～(๑⁃ ₃ ⁃๑)\n这个群组的成员都志愿成为我粉丝后援会的一员喔...？\n才没有呢！我开玩笑的啦(^_^;)…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102204360327671809",
+        "conversation_id": "2117156713749250455",
+        "created_at": "2026-11-02T07:27:50.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T08:27:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117156713749250455"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117156713749250455",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 186,
+                "expanded_url": "https://x.com/i/chat/group_join/g2117155107234316306/S2srUP513R",
+                "start": 163,
+                "url": "https://t.co/kFXfpPx7a7"
+              }
+            ]
+          },
+          "text": "呀吼～>⩊<☆\n我建立了这个叫作草莓共和国的群组哦，没有事先通知就擅作主张先拉了一些人进去了抱歉抱歉呦～(๑⁃ ₃ ⁃๑)\n这个群组的成员都志愿成为我粉丝后援会的一员喔...？\n才没有呢！我开玩笑的啦(^_^;)\n啊哈哈...总之希望草莓共和国可以成为大家自由的大淫窟大魔窟哦，开心地聊天，大家一起玩吧～！\n就这样哦^  ^ https://t.co/kFXfpPx7a7"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 537,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "呀吼～&gt;⩊&lt;☆\n我建立了这个叫作草莓共和国的群组哦，没有事先通知就擅作主张先拉了一些人进去了抱歉抱歉呦～(๑⁃ ₃ ⁃๑)\n这个群组的成员都志愿成为我粉丝后援会的一员喔...？\n才没有呢！我开玩笑的啦(^_^;)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117211722016801030",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 542,
+          "following_count": 1025,
+          "like_count": 12237,
+          "listed_count": 2,
+          "media_count": 443,
+          "tweet_count": 3005
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T01:14:40.000Z",
+        "description": "愛，愛，愛",
+        "id": "2102204360327671809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117210870266888223",
+        "name": "zT3xL8mP0vC",
+        "pinned_tweet_id": "2102583199788593529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102204360327671809/1790039808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102205066707156992/t_4XPOTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 381,
+          "following_count": 363,
+          "like_count": 6021,
+          "listed_count": 0,
+          "media_count": 584,
+          "tweet_count": 1807
+        },
+        "url": "",
+        "username": "4nVi2ge7Y",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

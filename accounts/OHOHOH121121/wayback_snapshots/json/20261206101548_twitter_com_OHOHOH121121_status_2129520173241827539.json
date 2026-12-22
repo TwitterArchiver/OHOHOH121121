@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2129520173241827539",
+    "created_at": "2026-12-06T10:15:48.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T11:15:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129520173241827539"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1995783037116973056",
+          "start": 3,
+          "username": "L0VELUMII"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129520173241827539",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 224
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129171242376642631",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @L0VELUMII: Eu sou feminista e apoio totalmente o feminismo mas ser feminista não significa denegrir os homens. O VERDADEIRO FEMINISMO n…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2129520173241827539",
+        "created_at": "2026-12-06T10:15:48.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:15:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129520173241827539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1995783037116973056",
+              "start": 3,
+              "username": "L0VELUMII"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129520173241827539",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 224
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129171242376642631",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @L0VELUMII: Eu sou feminista e apoio totalmente o feminismo mas ser feminista não significa denegrir os homens. O VERDADEIRO FEMINISMO n…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1995783037116973056",
+        "conversation_id": "2129171242376642631",
+        "created_at": "2026-12-05T11:09:16.000Z",
+        "display_text_range": [
+          0,
+          235
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:09:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129171242376642631"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129171242376642631",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 125,
+          "impression_count": 38796,
+          "like_count": 1383,
+          "quote_count": 44,
+          "reply_count": 166,
+          "retweet_count": 224
+        },
+        "reply_settings": "everyone",
+        "text": "Eu sou feminista e apoio totalmente o feminismo mas ser feminista não significa denegrir os homens. O VERDADEIRO FEMINISMO não se baseia em odiar homens. Verdadeiro feminismo é querer igualdade e justiça, não é mandar os outros abaixo."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129520173241827539",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 612,
+          "following_count": 1098,
+          "like_count": 13358,
+          "listed_count": 2,
+          "media_count": 519,
+          "tweet_count": 3385
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-02T09:12:19.000Z",
+        "description": "",
+        "id": "1995783037116973056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129513920750854326",
+        "name": "Lumi",
+        "pinned_tweet_id": "2082418785365926366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1995783037116973056/1796401186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128886990904942592/4WQJdeC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 8,
+          "like_count": 119,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "L0VELUMII",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

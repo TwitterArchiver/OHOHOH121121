@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2120766007556071761",
+    "created_at": "2026-11-12T10:49:54.000Z",
+    "display_text_range": [
+      16,
+      154
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:49:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120831443882410240"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2093583721538658304",
+          "start": 0,
+          "username": "fallingsnowQWQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120831443882410240",
+    "in_reply_to_user_id": "2093583721538658304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120766007556071761",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fallingsnowQWQ 但是这不代表他们不需要自救。我们能给的只有建议而已，尤其是我们网友的立场上，真正承受这些情绪和社会各种问题的只有他们而已。\n我们能给的只有建议而已。除非真的很在乎患者否则谁都没有办法永久的去陪他们一起去抗病情什么的。\n在说出积极自救这种话也需要给方法并且陪他们去试错的吧。害。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2120766007556071761",
+        "created_at": "2026-11-12T10:49:54.000Z",
+        "display_text_range": [
+          16,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:49:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120831443882410240"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2093583721538658304",
+              "start": 0,
+              "username": "fallingsnowQWQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120831443882410240",
+        "in_reply_to_user_id": "2093583721538658304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120766007556071761",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fallingsnowQWQ 但是这不代表他们不需要自救。我们能给的只有建议而已，尤其是我们网友的立场上，真正承受这些情绪和社会各种问题的只有他们而已。\n我们能给的只有建议而已。除非真的很在乎患者否则谁都没有办法永久的去陪他们一起去抗病情什么的。\n在说出积极自救这种话也需要给方法并且陪他们去试错的吧。害。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093583721538658304",
+        "conversation_id": "2120766007556071761",
+        "created_at": "2026-11-12T06:29:52.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T07:29:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120766007556071761"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120766007556071761",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 861,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "我还是觉得对抑郁症患者说让他们积极自救是一种傲慢的轻慢。就像是把你按进水里面告诉你快进化出来鱼鳃一样荒谬\n我支持抑郁症需要自救。但是现实是除非药物干预稳定或者稳定咨询关系外绝大部分患者都没办法自救"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120831443882410240",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 1066,
+          "like_count": 12501,
+          "listed_count": 2,
+          "media_count": 467,
+          "tweet_count": 3143
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-29T06:18:59.000Z",
+        "description": "落雪\n很高兴认识您",
+        "id": "2093583721538658304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120809713428492419",
+        "name": "fallingsnowQWQ",
+        "pinned_tweet_id": "2093713947610492957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093583721538658304/1787985408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102731306434203648/1gfPZp5o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 208,
+          "following_count": 139,
+          "like_count": 7211,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 1996
+        },
+        "url": "",
+        "username": "fallingsnowQWQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

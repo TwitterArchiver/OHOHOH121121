@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2131434991724929132",
+    "created_at": "2026-12-11T17:34:24.000Z",
+    "display_text_range": [
+      24,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T18:34:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131442490536509640"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2048770814816980994",
+          "start": 0,
+          "username": "624Shizuku624"
+        },
+        {
+          "end": 23,
+          "id": "1803701156792680448",
+          "start": 15,
+          "username": "lxc1780"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131442490536509640",
+    "in_reply_to_user_id": "2048770814816980994",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131442172386025495",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@624Shizuku624 @lxc1780 ok！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2131434991724929132",
+        "created_at": "2026-12-11T17:34:24.000Z",
+        "display_text_range": [
+          24,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T18:34:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131442490536509640"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2048770814816980994",
+              "start": 0,
+              "username": "624Shizuku624"
+            },
+            {
+              "end": 23,
+              "id": "1803701156792680448",
+              "start": 15,
+              "username": "lxc1780"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131442490536509640",
+        "in_reply_to_user_id": "2048770814816980994",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131442172386025495",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@624Shizuku624 @lxc1780 ok！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048770814816980994",
+        "conversation_id": "2131434991724929132",
+        "created_at": "2026-12-11T17:33:08.000Z",
+        "display_text_range": [
+          23,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T18:33:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131442172386025495"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2026259002813005824",
+              "start": 0,
+              "username": "OHOHOH121121"
+            },
+            {
+              "end": 22,
+              "id": "1803701156792680448",
+              "start": 14,
+              "username": "lxc1780"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131442172386025495",
+        "in_reply_to_user_id": "2026259002813005824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131442073727647935",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OHOHOH121121 @lxc1780 板烧鸡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131442490536509640",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 627,
+          "following_count": 1123,
+          "like_count": 13647,
+          "listed_count": 2,
+          "media_count": 539,
+          "tweet_count": 3455
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T14:28:52.000Z",
+        "description": "美国总统🇺🇸石浩墨\n专属座驾迈巴赫\n有事来装卸货场找我",
+        "id": "2048770814816980994",
+        "is_identity_verified": false,
+        "location": "双倍648",
+        "most_recent_tweet_id": "2131442172386025495",
+        "name": "♿️石浩墨♿️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048770814816980994/1796309788",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128418945694904320/WoH9Izpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 91,
+          "like_count": 7265,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 921
+        },
+        "url": "",
+        "username": "624Shizuku624",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-20T08:07:30.000Z",
+        "description": "社交退缩，尊重所有人。",
+        "id": "1803701156792680448",
+        "is_identity_verified": false,
+        "location": "布吉岛",
+        "most_recent_tweet_id": "2131434991724929132",
+        "name": "清和",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1803701156792680448/1796093242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113942094029131776/Amb_av3e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 205,
+          "following_count": 203,
+          "like_count": 2115,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 851
+        },
+        "url": "",
+        "username": "lxc1780",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

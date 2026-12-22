@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2131225430057500730",
+    "created_at": "2026-12-11T03:11:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T04:11:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131225430057500730"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2123601532881166336",
+          "start": 3,
+          "username": "NocTisoqa6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131225430057500730",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 48
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131071998529085657",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NocTisoqa6: 所有滥交的 约炮的  聊骚的 靠身体挣钱的\n 不管是\n原生家庭\n经济困难\n性压抑\n单纯想爽\n即使你们有1万种理由和苦衷，我也都理解你们\n错的不是你们，而是这个世界\n但请不要再宣传这是正常好吗？\n即使你是单身\n有人能接受吃屎 不代表屎可以被摆上餐桌…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2131225430057500730",
+        "created_at": "2026-12-11T03:11:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T04:11:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131225430057500730"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2123601532881166336",
+              "start": 3,
+              "username": "NocTisoqa6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131225430057500730",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 48
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131071998529085657",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NocTisoqa6: 所有滥交的 约炮的  聊骚的 靠身体挣钱的\n 不管是\n原生家庭\n经济困难\n性压抑\n单纯想爽\n即使你们有1万种理由和苦衷，我也都理解你们\n错的不是你们，而是这个世界\n但请不要再宣传这是正常好吗？\n即使你是单身\n有人能接受吃屎 不代表屎可以被摆上餐桌…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2123601532881166336",
+        "conversation_id": "2131071998529085657",
+        "created_at": "2026-12-10T17:02:12.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T18:02:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131071998529085657"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131071998529085657",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 27915,
+          "like_count": 723,
+          "quote_count": 4,
+          "reply_count": 35,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "所有滥交的 约炮的  聊骚的 靠身体挣钱的\n 不管是\n原生家庭\n经济困难\n性压抑\n单纯想爽\n即使你们有1万种理由和苦衷，我也都理解你们\n错的不是你们，而是这个世界\n但请不要再宣传这是正常好吗？\n即使你是单身\n有人能接受吃屎 不代表屎可以被摆上餐桌 \n更不代表你能告诉别人这是巧克力，然后骗人吃屎"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131225430057500730",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 1103,
+          "like_count": 13539,
+          "listed_count": 2,
+          "media_count": 538,
+          "tweet_count": 3437
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-20T02:25:36.000Z",
+        "description": "",
+        "id": "2123601532881166336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131211174960357389",
+        "name": "我还没准备好当你敌人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123601532881166336/1795250496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127099612058316800/cTEl0HJ1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 2,
+          "like_count": 141,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 174
+        },
+        "url": "",
+        "username": "NocTisoqa6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

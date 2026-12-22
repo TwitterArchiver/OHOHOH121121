@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132910405316218880"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2132910430351950111",
+    "created_at": "2026-12-15T18:47:28.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T19:47:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132910430351950111"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Aby5ZnO8Ps",
+          "end": 28,
+          "expanded_url": "https://x.com/OHOHOH121121/status/2132910430351950111/photo/1",
+          "media_key": "3_2132910405316218880",
+          "start": 5,
+          "url": "https://t.co/Aby5ZnO8Ps"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132910430351950111",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "alt_text": "なぜか、おばさんは「子どもはいろんなことをすぐに忘れてしまうし、親のケンカだって大人になれば記憶から消えてしまう」と思っているような気がする。\nあくまで私の感覚にすぎないけれど。ケンカが終わった後に話し合おうとしてみたけど、みんな私を避けるばかり。\n今回会ったあと、次はいつ会えるかわからない。別に彼らのことが気になっているわけじゃなくて、子どもたちのことが心配なんだ。\nこれ以上ケンカが続いたら、子どもたちはどうなるの？子どもの世界には逃げ場がないんだよ。大人なら避けたり、職場を変えたり、選択肢はいくらでもあるけれど。\nでも小さな子どもは、法律的にも、認知的にも、環境的にも逃げ出すことができないのに。子どもたちはどうすればいいの？\nこういうことは一度や二度じゃない（最初から両親もそう言っていたし）。\n子どもたちはどうなるの？まさか、このまま無理して耐え続けるしかないの？\n一番上の子がすごく顔色をうかがうのが上手なこと、あの人たちは本当にわかっているのかな？まだ8歳なのに、あんなに小さいのになんでそんなに気を使えるの？\nあーだめだ、考えれば考えるほど泣きたくなってくるし、すごく腹が立つ。もう寝るね。\nおやすみなさい。\n-----晴",
+        "media_key": "3_2132910405316218880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "睡不着。 https://t.co/Aby5ZnO8Ps"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "なぜか、おばさんは「子どもはいろんなことをすぐに忘れてしまうし、親のケンカだって大人になれば記憶から消えてしまう」と思っているような気がする。\nあくまで私の感覚にすぎないけれど。ケンカが終わった後に話し合おうとしてみたけど、みんな私を避けるばかり。\n今回会ったあと、次はいつ会えるかわからない。別に彼らのことが気になっているわけじゃなくて、子どもたちのことが心配なんだ。\nこれ以上ケンカが続いたら、子どもたちはどうなるの？子どもの世界には逃げ場がないんだよ。大人なら避けたり、職場を変えたり、選択肢はいくらでもあるけれど。\nでも小さな子どもは、法律的にも、認知的にも、環境的にも逃げ出すことができないのに。子どもたちはどうすればいいの？\nこういうことは一度や二度じゃない（最初から両親もそう言っていたし）。\n子どもたちはどうなるの？まさか、このまま無理して耐え続けるしかないの？\n一番上の子がすごく顔色をうかがうのが上手なこと、あの人たちは本当にわかっているのかな？まだ8歳なのに、あんなに小さいのになんでそんなに気を使えるの？\nあーだめだ、考えれば考えるほど泣きたくなってくるし、すごく腹が立つ。もう寝るね。\nおやすみなさい。\n-----晴",
+        "height": 2400,
+        "media_key": "3_2132910405316218880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZmetoabkAAtCih.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132910405316218880"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2132910430351950111",
+        "created_at": "2026-12-15T18:47:28.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T19:47:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132910430351950111"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Aby5ZnO8Ps",
+              "end": 28,
+              "expanded_url": "https://x.com/OHOHOH121121/status/2132910430351950111/photo/1",
+              "media_key": "3_2132910405316218880",
+              "start": 5,
+              "url": "https://t.co/Aby5ZnO8Ps"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132910430351950111",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "alt_text": "なぜか、おばさんは「子どもはいろんなことをすぐに忘れてしまうし、親のケンカだって大人になれば記憶から消えてしまう」と思っているような気がする。\nあくまで私の感覚にすぎないけれど。ケンカが終わった後に話し合おうとしてみたけど、みんな私を避けるばかり。\n今回会ったあと、次はいつ会えるかわからない。別に彼らのことが気になっているわけじゃなくて、子どもたちのことが心配なんだ。\nこれ以上ケンカが続いたら、子どもたちはどうなるの？子どもの世界には逃げ場がないんだよ。大人なら避けたり、職場を変えたり、選択肢はいくらでもあるけれど。\nでも小さな子どもは、法律的にも、認知的にも、環境的にも逃げ出すことができないのに。子どもたちはどうすればいいの？\nこういうことは一度や二度じゃない（最初から両親もそう言っていたし）。\n子どもたちはどうなるの？まさか、このまま無理して耐え続けるしかないの？\n一番上の子がすごく顔色をうかがうのが上手なこと、あの人たちは本当にわかっているのかな？まだ8歳なのに、あんなに小さいのになんでそんなに気を使えるの？\nあーだめだ、考えれば考えるほど泣きたくなってくるし、すごく腹が立つ。もう寝るね。\nおやすみなさい。\n-----晴",
+            "media_key": "3_2132910405316218880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "睡不着。 https://t.co/Aby5ZnO8Ps"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132910430351950111",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 650,
+          "following_count": 1156,
+          "like_count": 14057,
+          "listed_count": 2,
+          "media_count": 567,
+          "tweet_count": 3556
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

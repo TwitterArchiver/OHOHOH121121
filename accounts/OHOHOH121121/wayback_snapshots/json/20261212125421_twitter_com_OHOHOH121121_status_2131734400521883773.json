@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2131734400521883773",
+    "created_at": "2026-12-12T12:54:21.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T13:54:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131734400521883773"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2065372483726057472",
+          "start": 3,
+          "username": "IoneRuss"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131734400521883773",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 260
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131268939275784509",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IoneRuss: 其实我是非常鼓励男生多交异性朋友的，异性朋友多了整个人气质都不一样了，思想也会跟着改变。不是说那种肤浅的异性缘好。我不知道能不能get我意思，就是不会很压抑了。倒也不是女生天生就有爱人能力这种话，反正起码你跟女生分享个晚霞照片，人家不会给你起外号是晚…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2131734400521883773",
+        "created_at": "2026-12-12T12:54:21.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T13:54:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131734400521883773"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2065372483726057472",
+              "start": 3,
+              "username": "IoneRuss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131734400521883773",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 260
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131268939275784509",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IoneRuss: 其实我是非常鼓励男生多交异性朋友的，异性朋友多了整个人气质都不一样了，思想也会跟着改变。不是说那种肤浅的异性缘好。我不知道能不能get我意思，就是不会很压抑了。倒也不是女生天生就有爱人能力这种话，反正起码你跟女生分享个晚霞照片，人家不会给你起外号是晚…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065372483726057472",
+        "conversation_id": "2131268939275784509",
+        "created_at": "2026-12-11T06:04:46.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T07:04:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131268939275784509"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131268939275784509",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1057,
+          "impression_count": 564419,
+          "like_count": 10411,
+          "quote_count": 47,
+          "reply_count": 508,
+          "retweet_count": 260
+        },
+        "reply_settings": "everyone",
+        "text": "其实我是非常鼓励男生多交异性朋友的，异性朋友多了整个人气质都不一样了，思想也会跟着改变。不是说那种肤浅的异性缘好。我不知道能不能get我意思，就是不会很压抑了。倒也不是女生天生就有爱人能力这种话，反正起码你跟女生分享个晚霞照片，人家不会给你起外号是晚霞哥之类的。懂我意思吧。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131734400521883773",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 639,
+          "following_count": 1143,
+          "like_count": 13753,
+          "listed_count": 2,
+          "media_count": 541,
+          "tweet_count": 3474
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-12T09:56:39.000Z",
+        "description": "啥都发一点当朋友圈发 喜欢自说自话 \n除了女孩子以外其他别喊我姐姐，我很讨厌。\n银灰全肯定\n完全里昂孝女明日方舟孝女，我一天不孝我产品我就难受",
+        "id": "2065372483726057472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131732423868379643",
+        "name": "祝卿安",
+        "pinned_tweet_id": "2131334015110254699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065372483726057472/1786824495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130658418969243648/NE1WG21A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 799,
+          "following_count": 39,
+          "like_count": 2086,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2256
+        },
+        "url": "",
+        "username": "IoneRuss",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

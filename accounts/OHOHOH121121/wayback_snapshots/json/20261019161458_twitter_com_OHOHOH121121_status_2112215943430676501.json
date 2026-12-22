@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112215933330825216"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2112215943430676501",
+    "created_at": "2026-10-19T16:14:58.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T17:14:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112215943430676501"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/eT8YA9eFkx",
+          "end": 28,
+          "expanded_url": "https://x.com/OHOHOH121121/status/2112215943430676501/photo/1",
+          "media_key": "3_2112215933330825216",
+          "start": 5,
+          "url": "https://t.co/eT8YA9eFkx"
+        },
+        {
+          "display_url": "x.com/eeeleven0311o/…",
+          "end": 52,
+          "expanded_url": "https://twitter.com/eeeleven0311o/status/2112017183299789048",
+          "start": 29,
+          "url": "https://t.co/MT0xcIDt90"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112215943430676501",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2112215933330825216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112017183299789048",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "也来玩呱 https://t.co/eT8YA9eFkx https://t.co/MT0xcIDt90"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1182,
+        "media_key": "3_2112215933330825216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAZM0saoAAuUVG.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1182,
+        "media_key": "3_2112017175062163456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9kbkcasAAR70g.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112215933330825216"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2112215943430676501",
+        "created_at": "2026-10-19T16:14:58.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T17:14:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112215943430676501"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eT8YA9eFkx",
+              "end": 28,
+              "expanded_url": "https://x.com/OHOHOH121121/status/2112215943430676501/photo/1",
+              "media_key": "3_2112215933330825216",
+              "start": 5,
+              "url": "https://t.co/eT8YA9eFkx"
+            },
+            {
+              "display_url": "x.com/eeeleven0311o/…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/eeeleven0311o/status/2112017183299789048",
+              "start": 29,
+              "url": "https://t.co/MT0xcIDt90"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112215943430676501",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112215933330825216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112017183299789048",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "也来玩呱 https://t.co/eT8YA9eFkx https://t.co/MT0xcIDt90"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112017175062163456"
+          ]
+        },
+        "author_id": "1800625969688125440",
+        "conversation_id": "2112017183299789048",
+        "created_at": "2026-10-19T03:05:10.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T04:05:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112017183299789048"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vt06cMs2XW",
+              "end": 30,
+              "expanded_url": "https://x.com/eeeleven0311o/status/2112017183299789048/photo/1",
+              "media_key": "3_2112017175062163456",
+              "start": 7,
+              "url": "https://t.co/vt06cMs2XW"
+            },
+            {
+              "display_url": "x.com/MIcedblacktea/…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/MIcedblacktea/status/2111874174994063723",
+              "start": 31,
+              "url": "https://t.co/fh07iwK3xl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112017183299789048",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112017175062163456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 337,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111874174994063723",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也想玩这个 https://t.co/vt06cMs2XW https://t.co/fh07iwK3xl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112215943430676501",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 513,
+          "following_count": 981,
+          "like_count": 11679,
+          "listed_count": 2,
+          "media_count": 404,
+          "tweet_count": 2848
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-11T20:28:07.000Z",
+        "description": "我叫十一丨OD丨二游丨音游 友一切w\n互fo大欢迎🤲 🌱🧣，creek全肯定\n\n为了美好的每一天\n\n防炸：@eleven0311e",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 53,
+                "username": "eleven0311e"
+              }
+            ]
+          }
+        },
+        "id": "1800625969688125440",
+        "is_identity_verified": false,
+        "location": "5.2km",
+        "most_recent_tweet_id": "2112195180711518474",
+        "name": "𝖊𝖑𝖊𝖛𝖊𝖓.",
+        "pinned_tweet_id": "2039304504198533224",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800625969688125440/1772299684",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034981439624945665/1cUyRw0L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 272,
+          "following_count": 537,
+          "like_count": 16086,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 2609
+        },
+        "url": "",
+        "username": "eeeleven0311o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

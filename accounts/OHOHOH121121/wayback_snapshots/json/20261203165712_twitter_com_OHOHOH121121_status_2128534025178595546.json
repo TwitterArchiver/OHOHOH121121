@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2128534025178595546",
+    "created_at": "2026-12-03T16:57:12.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:57:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128534025178595546"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1733001101836800000",
+          "start": 3,
+          "username": "LD93727482988"
+        },
+        {
+          "end": 32,
+          "id": "563646483",
+          "start": 19,
+          "username": "hoshusokuhou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128534025178595546",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 117
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128128275725648256",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LD93727482988: @hoshusokuhou 你们挺好，和这些傻逼隔着大海，我们就惨了，这些傻逼天天就在身边"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2128534025178595546",
+        "created_at": "2026-12-03T16:57:12.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:57:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128534025178595546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1733001101836800000",
+              "start": 3,
+              "username": "LD93727482988"
+            },
+            {
+              "end": 32,
+              "id": "563646483",
+              "start": 19,
+              "username": "hoshusokuhou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128534025178595546",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 117
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128128275725648256",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LD93727482988: @hoshusokuhou 你们挺好，和这些傻逼隔着大海，我们就惨了，这些傻逼天天就在身边"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1733001101836800000",
+        "conversation_id": "2128103248452374628",
+        "created_at": "2026-12-02T14:04:54.000Z",
+        "display_text_range": [
+          14,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T15:04:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128128275725648256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "563646483",
+              "start": 0,
+              "username": "hoshusokuhou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128128275725648256",
+        "in_reply_to_user_id": "563646483",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 93,
+          "impression_count": 202654,
+          "like_count": 6005,
+          "quote_count": 12,
+          "reply_count": 77,
+          "retweet_count": 117
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128103248452374628",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hoshusokuhou 你们挺好，和这些傻逼隔着大海，我们就惨了，这些傻逼天天就在身边"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128534025178595546",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 1097,
+          "like_count": 13293,
+          "listed_count": 2,
+          "media_count": 513,
+          "tweet_count": 3360
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-08T05:50:43.000Z",
+        "description": "没有",
+        "id": "1733001101836800000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128500843389612236",
+        "name": "LD",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1733001101836800000/1702014869",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1733001903523475456/szOv7e_q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 31,
+          "like_count": 67,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 1256
+        },
+        "url": "",
+        "username": "LD93727482988",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-04-26T08:53:00.000Z",
+        "description": "日本の安全保障・政治・エネルギー・経済・歴史問題を中心に、データ・グラフ・地図アニメ制作で独自の視点から深掘り考察を発信。\n映像クリエイターとしても活動中\n連絡はこちら → https://t.co/uvMEDX1IPi",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "form1.fc2.com/form/?id=927697",
+                "end": 110,
+                "expanded_url": "http://form1.fc2.com/form/?id=927697",
+                "start": 87,
+                "url": "https://t.co/uvMEDX1IPi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hosyusokuhou.jp",
+                "end": 23,
+                "expanded_url": "http://hosyusokuhou.jp/",
+                "start": 0,
+                "url": "https://t.co/m6bpFfASGs"
+              }
+            ]
+          }
+        },
+        "id": "563646483",
+        "is_identity_verified": false,
+        "location": "JAPAN",
+        "most_recent_tweet_id": "2128533619249680421",
+        "name": "保守速",
+        "pinned_tweet_id": "2093812377494139024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/563646483/1402408853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2343684633/352jqu56kixeqz2y17t9_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287782,
+          "following_count": 19296,
+          "like_count": 2802,
+          "listed_count": 2024,
+          "media_count": 4510,
+          "tweet_count": 25349
+        },
+        "url": "https://t.co/m6bpFfASGs",
+        "username": "hoshusokuhou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

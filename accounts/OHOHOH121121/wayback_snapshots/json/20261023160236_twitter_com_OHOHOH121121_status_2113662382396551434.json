@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2113653535435083898",
+    "created_at": "2026-10-23T16:02:36.000Z",
+    "display_text_range": [
+      13,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T17:02:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113662382396551434"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1743248793003491328",
+          "start": 0,
+          "username": "fjfhhh25366"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113662382396551434",
+    "in_reply_to_user_id": "1743248793003491328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113656935593775422",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fjfhhh25366 况且向着外人的事情是前两年发生而已，那时候她被诬陷骂人和霸凌人我们却觉得是不是她有问题并且还不清楚事情就骂她。这个估计会让她记到现在。\n现在想到真的特别后悔...."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2113653535435083898",
+        "created_at": "2026-10-23T16:02:36.000Z",
+        "display_text_range": [
+          13,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T17:02:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113662382396551434"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1743248793003491328",
+              "start": 0,
+              "username": "fjfhhh25366"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113662382396551434",
+        "in_reply_to_user_id": "1743248793003491328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113656935593775422",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fjfhhh25366 况且向着外人的事情是前两年发生而已，那时候她被诬陷骂人和霸凌人我们却觉得是不是她有问题并且还不清楚事情就骂她。这个估计会让她记到现在。\n现在想到真的特别后悔...."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1743248793003491328",
+        "conversation_id": "2113653535435083898",
+        "created_at": "2026-10-23T15:40:57.000Z",
+        "display_text_range": [
+          14,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T16:40:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113656935593775422"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2026259002813005824",
+              "start": 0,
+              "username": "OHOHOH121121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113656935593775422",
+        "in_reply_to_user_id": "2026259002813005824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113653535435083898",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OHOHOH121121 小孩子情绪可能来的快去的也快，顺口说两句就很伤人，但自己说忘就忘了。情绪不好不意味着感情不好呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113662382396551434",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 988,
+          "like_count": 11965,
+          "listed_count": 2,
+          "media_count": 416,
+          "tweet_count": 2902
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-05T12:31:26.000Z",
+        "description": "我不认识你\n匿名提问箱在下面⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fjfhhh25366/pix",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fjfhhh25366/pix",
+                "start": 0,
+                "url": "https://t.co/1Jl9XWD73J"
+              }
+            ]
+          }
+        },
+        "id": "1743248793003491328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113661774369296588",
+        "name": "我是天素罗",
+        "pinned_tweet_id": "2105705783510098178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1743248793003491328/1778694815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104908329546059776/C7Fmwd8R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 879,
+          "like_count": 8199,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 376
+        },
+        "url": "https://t.co/1Jl9XWD73J",
+        "username": "fjfhhh25366",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

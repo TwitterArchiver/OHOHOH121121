@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119079739071799296"
+      ],
+      "media_source_tweet_id": [
+        "2119079760903192603"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2119206934863827270",
+    "created_at": "2026-11-07T23:14:40.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T00:14:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119206934863827270"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2074049976204935168",
+          "start": 3,
+          "username": "wrtwrtqeif"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8gp8lkOj4m",
+          "end": 62,
+          "expanded_url": "https://x.com/wrtwrtqeif/status/2119079760903192603/photo/1",
+          "media_key": "3_2119079739071799296",
+          "start": 39,
+          "url": "https://t.co/8gp8lkOj4m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119206934863827270",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119079739071799296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119079760903192603",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wrtwrtqeif: 我面对这种母人，我已经说不出来话了，完全支教 https://t.co/8gp8lkOj4m"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 591,
+        "media_key": "3_2119079739071799296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWh7y5oaIAA_-70.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119079739071799296"
+          ],
+          "media_source_tweet_id": [
+            "2119079760903192603"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2119206934863827270",
+        "created_at": "2026-11-07T23:14:40.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T00:14:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119206934863827270"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2074049976204935168",
+              "start": 3,
+              "username": "wrtwrtqeif"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8gp8lkOj4m",
+              "end": 62,
+              "expanded_url": "https://x.com/wrtwrtqeif/status/2119079760903192603/photo/1",
+              "media_key": "3_2119079739071799296",
+              "start": 39,
+              "url": "https://t.co/8gp8lkOj4m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119206934863827270",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119079739071799296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119079760903192603",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wrtwrtqeif: 我面对这种母人，我已经说不出来话了，完全支教 https://t.co/8gp8lkOj4m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119079739071799296"
+          ]
+        },
+        "author_id": "2074049976204935168",
+        "conversation_id": "2119079760903192603",
+        "created_at": "2026-11-07T14:49:20.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T15:49:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119079760903192603"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8gp8lkOj4m",
+              "end": 46,
+              "expanded_url": "https://x.com/wrtwrtqeif/status/2119079760903192603/photo/1",
+              "media_key": "3_2119079739071799296",
+              "start": 23,
+              "url": "https://t.co/8gp8lkOj4m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119079760903192603",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119079739071799296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 117084,
+          "like_count": 836,
+          "quote_count": 13,
+          "reply_count": 160,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "我面对这种母人，我已经说不出来话了，完全支教 https://t.co/8gp8lkOj4m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119206934863827270",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 1059,
+          "like_count": 12408,
+          "listed_count": 2,
+          "media_count": 460,
+          "tweet_count": 3113
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T08:37:55.000Z",
+        "description": "郑重通知 此号是故意发布负面、低脂、恶俗、反人类言论的账号 所有内容均为了取悦自己 并通过推文的形式强行影响他人心智 如果在读了我的言论后发现有出现生理性不适等症状那恭喜你 你怀了我的孩子（不要把我的言论截图搬运到墙内）我妈：@58576Kitty",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 124,
+                "start": 113,
+                "username": "58576Kitty"
+              }
+            ]
+          }
+        },
+        "id": "2074049976204935168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119132069519581640",
+        "name": "wrt",
+        "pinned_tweet_id": "2111435489442209857",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074049976204935168/1789290152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114318808873885696/iV47p-C1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 213,
+          "like_count": 4042,
+          "listed_count": 0,
+          "media_count": 320,
+          "tweet_count": 2251
+        },
+        "url": "",
+        "username": "wrtwrtqeif",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

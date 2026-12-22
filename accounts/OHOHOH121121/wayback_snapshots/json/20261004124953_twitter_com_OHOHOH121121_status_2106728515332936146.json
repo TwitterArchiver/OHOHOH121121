@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2106728515332936146",
+    "created_at": "2026-10-04T12:49:53.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T13:49:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106728515332936146"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Rococo90933671…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/Rococo90933671/status/2106619137388605897",
+          "start": 14,
+          "url": "https://t.co/CkcQVOa1kT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106728515332936146",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106619137388605897",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个世界没有他在乎的人了吗 https://t.co/CkcQVOa1kT"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 81780,
+        "height": 1920,
+        "media_key": "13_2106618929921540096",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106618929921540096/img/7fjyhxFi32kHDDQl.jpg",
+        "public_metrics": {
+          "view_count": 35148
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106618929921540096/vid/avc1/720x1280/EW0Yx3-lcRxwZu0w.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106618929921540096/vid/avc1/480x852/DdBZmR0pMR3DCc9-.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106618929921540096/vid/avc1/320x568/58c-grSlqT8Qeiha.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106618929921540096/pl/AHDMSO5C3azvi_dS.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106618929921540096/vid/avc1/1080x1920/kpKoAgwnRN8_JzCs.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2106728515332936146",
+        "created_at": "2026-10-04T12:49:53.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:49:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106728515332936146"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Rococo90933671…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/Rococo90933671/status/2106619137388605897",
+              "start": 14,
+              "url": "https://t.co/CkcQVOa1kT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106728515332936146",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106619137388605897",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个世界没有他在乎的人了吗 https://t.co/CkcQVOa1kT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106618929921540096"
+          ]
+        },
+        "author_id": "1303335410609790976",
+        "conversation_id": "2106619137388605897",
+        "created_at": "2026-10-04T05:35:16.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:35:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106619137388605897"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7k8GTkiGTw",
+              "end": 36,
+              "expanded_url": "https://x.com/Rococo90933671/status/2106619137388605897/video/1",
+              "media_key": "13_2106618929921540096",
+              "start": 13,
+              "url": "https://t.co/7k8GTkiGTw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106619137388605897",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106618929921540096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 84,
+          "impression_count": 53937,
+          "like_count": 329,
+          "quote_count": 3,
+          "reply_count": 43,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "网传中国发生学院枪击案了 https://t.co/7k8GTkiGTw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106728515332936146",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 514,
+          "following_count": 985,
+          "like_count": 11373,
+          "listed_count": 2,
+          "media_count": 374,
+          "tweet_count": 2745
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-08T14:12:46.000Z",
+        "description": "24岁，但不是学生，因为本科已退学。十七年war3玩家、语言爱好者，梦想是成为polyglot。椎名林檎を愛する。互fo可以私信来要，别藏着掖着，想和大家交朋友哦。不会屏蔽任何人，因为没有这种习惯。Langues: 🇬🇧🇯🇵🇫🇷。大狐帝国为十多年前的初中时代作为历史爱好者的自创设定",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rococo90933671",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rococo90933671",
+                "start": 0,
+                "url": "https://t.co/FNHXVrsXJh"
+              }
+            ]
+          }
+        },
+        "id": "1303335410609790976",
+        "is_identity_verified": false,
+        "location": "IP属地：大狐京师文华殿",
+        "most_recent_tweet_id": "2106718962989859087",
+        "name": "大狐帝国史官邹智萱（笔名段歌文）",
+        "pinned_tweet_id": "2084662210375344389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303335410609790976/1756193334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960243028746280960/c3BZrJmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15092,
+          "following_count": 3292,
+          "like_count": 53217,
+          "listed_count": 48,
+          "media_count": 5715,
+          "tweet_count": 28079
+        },
+        "url": "https://t.co/FNHXVrsXJh",
+        "username": "Rococo90933671",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

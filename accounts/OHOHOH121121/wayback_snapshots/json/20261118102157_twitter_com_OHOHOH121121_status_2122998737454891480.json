@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2122998737454891480",
+    "created_at": "2026-11-18T10:21:57.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T11:21:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122998737454891480"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1012237542173753344",
+          "start": 3,
+          "username": "Supa7onyzzz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122998737454891480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 150
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122675824461590974",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Supa7onyzzz: 请你们都好好活着。\n草泥马的别死啊。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2122998737454891480",
+        "created_at": "2026-11-18T10:21:57.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:21:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122998737454891480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1012237542173753344",
+              "start": 3,
+              "username": "Supa7onyzzz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122998737454891480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 150
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122675824461590974",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Supa7onyzzz: 请你们都好好活着。\n草泥马的别死啊。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1012237542173753344",
+        "conversation_id": "2122675824461590974",
+        "created_at": "2026-11-17T12:58:48.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:58:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122675824461590974"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122675824461590974",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 22017,
+          "like_count": 1145,
+          "quote_count": 4,
+          "reply_count": 32,
+          "retweet_count": 150
+        },
+        "reply_settings": "everyone",
+        "text": "请你们都好好活着。\n草泥马的别死啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122998737454891480",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 1083,
+          "like_count": 12620,
+          "listed_count": 2,
+          "media_count": 478,
+          "tweet_count": 3198
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-28T07:33:31.000Z",
+        "description": "aka. Normal1zer / 🇨🇳 / 26 / i play games, music & many things / founder of @SilentXords / sound director for @ParadigmReboot / contact: DM or ✉️↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 75,
+                "username": "SilentXords"
+              },
+              {
+                "end": 124,
+                "start": 109,
+                "username": "ParadigmReboot"
+              }
+            ]
+          }
+        },
+        "id": "1012237542173753344",
+        "is_identity_verified": false,
+        "location": "supa777@qq.com",
+        "most_recent_tweet_id": "2122950302521491642",
+        "name": "Supa7onyz",
+        "pinned_tweet_id": "1364270336032710656",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1012237542173753344/1532916978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068249068032397313/_n9OjtB8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5346,
+          "following_count": 635,
+          "like_count": 946,
+          "listed_count": 12,
+          "media_count": 281,
+          "tweet_count": 1313
+        },
+        "url": "",
+        "username": "Supa7onyzzz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

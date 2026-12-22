@@ -1,0 +1,163 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "card_uri": "https://t.co/9xcyPmWGTs",
+    "conversation_id": "2131642629838528994",
+    "created_at": "2026-12-12T06:49:41.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T07:49:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131642629838528994"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "梦幻的奇迹乐园's Space · Where live audio conversations happen",
+          "display_url": "x.com/i/spaces/1zkWg…",
+          "end": 23,
+          "expanded_url": "https://x.com/i/spaces/1zkWgjLdyvkdQP",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2131642630790606848/kM_5LD1d?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2131642630790606848/kM_5LD1d?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 0,
+          "status": 200,
+          "title": "Happening now: 你们要聊天吗？（静静看着你们聊天） / X",
+          "unwound_url": "https://x.com/i/spaces/1zkWgjLdyvkdQP",
+          "url": "https://t.co/9xcyPmWGTs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131642629838528994",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/9xcyPmWGTs"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "card_uri": "https://t.co/9xcyPmWGTs",
+        "conversation_id": "2131642629838528994",
+        "created_at": "2026-12-12T06:49:41.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T07:49:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131642629838528994"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "梦幻的奇迹乐园's Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1zkWg…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1zkWgjLdyvkdQP",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2131642630790606848/kM_5LD1d?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2131642630790606848/kM_5LD1d?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 你们要聊天吗？（静静看着你们聊天） / X",
+              "unwound_url": "https://x.com/i/spaces/1zkWgjLdyvkdQP",
+              "url": "https://t.co/9xcyPmWGTs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131642629838528994",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/9xcyPmWGTs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131642629838528994",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 634,
+          "following_count": 1135,
+          "like_count": 13710,
+          "listed_count": 2,
+          "media_count": 540,
+          "tweet_count": 3461
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

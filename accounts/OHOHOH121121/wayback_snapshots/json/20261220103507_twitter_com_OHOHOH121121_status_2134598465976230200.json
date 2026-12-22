@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2134370005060084069",
+    "created_at": "2026-12-20T10:35:07.000Z",
+    "display_text_range": [
+      14,
+      162
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T11:35:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134598465976230200"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2083858416402079745",
+          "start": 0,
+          "username": "EvansRichter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134598465976230200",
+    "in_reply_to_user_id": "2083858416402079745",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134370005060084069",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EvansRichter 怎么评论区全是在骂你的....🫠有点力竭了....她们是不了解这个世界上还有很多很多因为苦难被迫从事这行业的人吗....？\n共情能力怎么那么差了....该骂的不是那些嫖客吗......🫠🫠🫠🫠有需求才会衍生出这行业出来啊....哪个国家都一样....\n且精神病患者在中国的处境是很差的那种情况吧。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2134370005060084069",
+        "created_at": "2026-12-20T10:35:07.000Z",
+        "display_text_range": [
+          14,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T11:35:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134598465976230200"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2083858416402079745",
+              "start": 0,
+              "username": "EvansRichter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134598465976230200",
+        "in_reply_to_user_id": "2083858416402079745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134370005060084069",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EvansRichter 怎么评论区全是在骂你的....🫠有点力竭了....她们是不了解这个世界上还有很多很多因为苦难被迫从事这行业的人吗....？\n共情能力怎么那么差了....该骂的不是那些嫖客吗......🫠🫠🫠🫠有需求才会衍生出这行业出来啊....哪个国家都一样....\n且精神病患者在中国的处境是很差的那种情况吧。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083858416402079745",
+        "conversation_id": "2134370005060084069",
+        "created_at": "2026-12-19T19:27:18.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T20:26:53.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134369902073200901",
+          "2134370005060084069"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhoxingy350110…",
+              "end": 136,
+              "expanded_url": "https://twitter.com/zhoxingy350110/status/2134367322622312658",
+              "start": 113,
+              "url": "https://t.co/FlJO9cn8az"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134370005060084069",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1280,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134367322622312658",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还有一些女生，缺钱到去接伤口定制。伤口定制就是，买家出钱定制图案，让她们拿刀刻在自己皮肤上。什么位置也是买家指定，不过也要花钱。\n拿刀割自己，不算卖淫吧，没有出卖女性的尊严吧。你愿意帮助一下这样的女孩吗？很多还都是未成年呢。 https://t.co/FlJO9cn8az"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134598465976230200",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 651,
+          "following_count": 1165,
+          "like_count": 14155,
+          "listed_count": 2,
+          "media_count": 578,
+          "tweet_count": 3596
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男\n小号@AurelianOrient  是里推，欢迎熟人来和我玩。\n🇵🇸🕊️\n欢迎互fo，互fo欢迎扩列",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 4,
+                "username": "AurelianOrient"
+              }
+            ]
+          }
+        },
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134598276959629557",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2134541206793449788",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130944671119814656/NIGSLbSn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 838,
+          "following_count": 1717,
+          "like_count": 32313,
+          "listed_count": 1,
+          "media_count": 249,
+          "tweet_count": 8631
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

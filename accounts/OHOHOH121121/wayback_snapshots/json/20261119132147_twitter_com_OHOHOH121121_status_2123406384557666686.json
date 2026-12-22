@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2123406384557666686",
+    "created_at": "2026-11-19T13:21:47.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:21:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123406384557666686"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Kkxdfq/status/…",
+          "end": 65,
+          "expanded_url": "https://twitter.com/Kkxdfq/status/2123294694910435411",
+          "start": 42,
+          "url": "https://t.co/8PhjpRBXAX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123406384557666686",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123294694910435411",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "下个星期一要spm却根本没有复习的心情belike：\n（劝也没有用了，彻底放弃了） https://t.co/8PhjpRBXAX"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7732,
+        "height": 892,
+        "media_key": "13_2123294675025186816",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123294675025186816/img/NwRmFrBtqDLOMLR2.jpg",
+        "public_metrics": {
+          "view_count": 113868
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123294675025186816/vid/avc1/320x396/pX3jElIOWN1zeGNx.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123294675025186816/vid/avc1/480x594/mc0346jPBsg3X9e_.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123294675025186816/vid/avc1/720x892/b6tIuSlnmePnt-7Z.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123294675025186816/pl/tAdOsemb4ODwDKiA.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2123406384557666686",
+        "created_at": "2026-11-19T13:21:47.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:21:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123406384557666686"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Kkxdfq/status/…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/Kkxdfq/status/2123294694910435411",
+              "start": 42,
+              "url": "https://t.co/8PhjpRBXAX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123406384557666686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123294694910435411",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "下个星期一要spm却根本没有复习的心情belike：\n（劝也没有用了，彻底放弃了） https://t.co/8PhjpRBXAX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123294675025186816"
+          ]
+        },
+        "author_id": "2088462716314976256",
+        "conversation_id": "2123294694910435411",
+        "created_at": "2026-11-19T05:57:58.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123294694910435411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/E7iaP2dcuE",
+              "end": 23,
+              "expanded_url": "https://x.com/Kkxdfq/status/2123294694910435411/video/1",
+              "media_key": "13_2123294675025186816",
+              "start": 0,
+              "url": "https://t.co/E7iaP2dcuE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123294694910435411",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2123294675025186816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1652,
+          "impression_count": 323948,
+          "like_count": 12323,
+          "quote_count": 332,
+          "reply_count": 21,
+          "retweet_count": 3463
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/E7iaP2dcuE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123406384557666686",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 1088,
+          "like_count": 12669,
+          "listed_count": 2,
+          "media_count": 479,
+          "tweet_count": 3218
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T03:08:29.000Z",
+        "description": "그럼 쭉, 이렇게 날 가지고 있어 줘⋯⋯⋯.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "o2o.luv3r.me",
+                "end": 23,
+                "expanded_url": "https://o2o.luv3r.me",
+                "start": 0,
+                "url": "https://t.co/isUZ9S1OxT"
+              }
+            ]
+          }
+        },
+        "id": "2088462716314976256",
+        "is_identity_verified": false,
+        "location": "네?",
+        "most_recent_tweet_id": "2123406202721988790",
+        "name": "피준식",
+        "pinned_tweet_id": "2098389632014782770",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088462716314976256/1790695857",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122555291896320000/cB2FLp8N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 347,
+          "following_count": 148,
+          "like_count": 1997,
+          "listed_count": 0,
+          "media_count": 696,
+          "tweet_count": 2502
+        },
+        "url": "https://t.co/isUZ9S1OxT",
+        "username": "Kkxdfq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2118321271813603423",
+    "created_at": "2026-11-05T13:02:31.000Z",
+    "display_text_range": [
+      10,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:02:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118328105895116893"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "3238412713",
+          "start": 0,
+          "username": "isle1021"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118328105895116893",
+    "in_reply_to_user_id": "3238412713",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118321271813603423",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@isle1021 性骚扰和猥亵是没有理由的，甚至都不需要看对方的长相性别这些，只是想做就做而已，因为这是可控的行为啊，且最容易得到优越感"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2118321263597006848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXJ90TbMAAXKI9.jpg",
+        "width": 474
+      },
+      {
+        "height": 720,
+        "media_key": "3_2118321263617982464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXJ90YbQAAmXkw.jpg",
+        "width": 420
+      },
+      {
+        "height": 1214,
+        "media_key": "3_2118321263630594048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXJ90bbsAA-cJP.jpg",
+        "width": 926
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2118321263605350400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXJ90VagAAwohq.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2118321271813603423",
+        "created_at": "2026-11-05T13:02:31.000Z",
+        "display_text_range": [
+          10,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:02:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118328105895116893"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "3238412713",
+              "start": 0,
+              "username": "isle1021"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118328105895116893",
+        "in_reply_to_user_id": "3238412713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118321271813603423",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@isle1021 性骚扰和猥亵是没有理由的，甚至都不需要看对方的长相性别这些，只是想做就做而已，因为这是可控的行为啊，且最容易得到优越感"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118321263597006848",
+            "3_2118321263617982464",
+            "3_2118321263630594048",
+            "3_2118321263605350400"
+          ]
+        },
+        "author_id": "3238412713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118321271813603423",
+        "created_at": "2026-11-05T12:35:22.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:35:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118321271813603423"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bFgBuFvF87",
+              "end": 162,
+              "expanded_url": "https://x.com/isle1021/status/2118321271813603423/photo/1",
+              "media_key": "3_2118321263597006848",
+              "start": 139,
+              "url": "https://t.co/bFgBuFvF87"
+            },
+            {
+              "display_url": "pic.x.com/bFgBuFvF87",
+              "end": 162,
+              "expanded_url": "https://x.com/isle1021/status/2118321271813603423/photo/1",
+              "media_key": "3_2118321263617982464",
+              "start": 139,
+              "url": "https://t.co/bFgBuFvF87"
+            },
+            {
+              "display_url": "pic.x.com/bFgBuFvF87",
+              "end": 162,
+              "expanded_url": "https://x.com/isle1021/status/2118321271813603423/photo/1",
+              "media_key": "3_2118321263630594048",
+              "start": 139,
+              "url": "https://t.co/bFgBuFvF87"
+            },
+            {
+              "display_url": "pic.x.com/bFgBuFvF87",
+              "end": 162,
+              "expanded_url": "https://x.com/isle1021/status/2118321271813603423/photo/1",
+              "media_key": "3_2118321263605350400",
+              "start": 139,
+              "url": "https://t.co/bFgBuFvF87"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118321271813603423",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118321263597006848"
+          },
+          {
+            "media_key": "3_2118321263617982464"
+          },
+          {
+            "media_key": "3_2118321263630594048"
+          },
+          {
+            "media_key": "3_2118321263605350400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 65,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "接下来我要说一件非常无聊的事\n我在还是学生的时候曾在电车里被电车色狼猥亵过两次\n\n我没想到自己年轻的时候能理解年纪轻轻就饱受性骚扰折磨的女孩的心情\n万万没想到我一个大男人居然也会被男的给猥亵了这真是我这辈子经历过最恐怖的事之一了\n\n我想对猥亵我的人说：“我到底哪点吸引你了？” https://t.co/bFgBuFvF87"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118328105895116893",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 561,
+          "following_count": 1048,
+          "like_count": 12306,
+          "listed_count": 2,
+          "media_count": 453,
+          "tweet_count": 3066
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-07T01:50:39.000Z",
+        "description": "我叫李在焕。记录一下日常的随感、兴趣爱好以及生活点滴。 副号 →@Neptunus1027 匿名提问 →https://t.co/jMqoZhh7b6\n#异能派艺人集团垃圾复仇者联盟 \n#異能派芸人集団カスアベンジャーズ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 91,
+                "start": 76,
+                "tag": "异能派艺人集团垃圾复仇者联盟"
+              },
+              {
+                "end": 110,
+                "start": 93,
+                "tag": "異能派芸人集団カスアベンジャーズ"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 45,
+                "start": 32,
+                "username": "Neptunus1027"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/isle1021",
+                "end": 75,
+                "expanded_url": "https://ngl.link/isle1021",
+                "start": 52,
+                "url": "https://t.co/jMqoZhh7b6"
+              }
+            ]
+          }
+        },
+        "id": "3238412713",
+        "is_identity_verified": false,
+        "location": "异能派艺人集团垃圾复仇者联盟 ",
+        "most_recent_tweet_id": "2118327678113898842",
+        "name": "李在焕(旧名: 朝雾 千种, 仓光)",
+        "pinned_tweet_id": "2072991799271166435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3238412713/1793000147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118172510508449792/0gukDNAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1517,
+          "following_count": 1435,
+          "like_count": 60566,
+          "listed_count": 10,
+          "media_count": 10375,
+          "tweet_count": 85056
+        },
+        "url": "",
+        "username": "isle1021",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

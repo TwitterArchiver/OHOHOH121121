@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2127328796915413327",
+    "created_at": "2026-11-30T09:08:03.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T10:08:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127328796915413327"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1948550509801127936",
+          "start": 3,
+          "username": "JangHeya8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127328796915413327",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127076113038152128",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JangHeya8964: 看到那种千篇一律的回复 比如“急”“你这么说有男的加你吗”“暖男排狗后面”以及夸了一个并不符合大众审美的人就会得到“你老婆 你老公”这种，我会感到无力。难道你们所做所说 最后都只为了婚恋和交配吗，不过就算你们满脑子都是性和爱 我想做你们的伴侣…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2127328796915413327",
+        "created_at": "2026-11-30T09:08:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:08:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127328796915413327"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1948550509801127936",
+              "start": 3,
+              "username": "JangHeya8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127328796915413327",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127076113038152128",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JangHeya8964: 看到那种千篇一律的回复 比如“急”“你这么说有男的加你吗”“暖男排狗后面”以及夸了一个并不符合大众审美的人就会得到“你老婆 你老公”这种，我会感到无力。难道你们所做所说 最后都只为了婚恋和交配吗，不过就算你们满脑子都是性和爱 我想做你们的伴侣…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948550509801127936",
+        "conversation_id": "2127076113038152128",
+        "created_at": "2026-11-29T16:23:59.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:23:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127076113038152128"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127076113038152128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1710,
+          "like_count": 82,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "看到那种千篇一律的回复 比如“急”“你这么说有男的加你吗”“暖男排狗后面”以及夸了一个并不符合大众审美的人就会得到“你老婆 你老公”这种，我会感到无力。难道你们所做所说 最后都只为了婚恋和交配吗，不过就算你们满脑子都是性和爱 我想做你们的伴侣也依旧倒霉，脑子里充满网络梗的人相处起来让人很不适"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127328796915413327",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 1095,
+          "like_count": 13108,
+          "listed_count": 2,
+          "media_count": 507,
+          "tweet_count": 3307
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-25T01:07:08.000Z",
+        "description": "一种相思花自飘零水自流",
+        "id": "1948550509801127936",
+        "is_identity_verified": false,
+        "location": "我还有好多话想说",
+        "most_recent_tweet_id": "2127301635592650761",
+        "name": "葱之蹄",
+        "pinned_tweet_id": "2123090412034502659",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948550509801127936/1785764445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984834476346601472/7FgK4s-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 614,
+          "following_count": 257,
+          "like_count": 18492,
+          "listed_count": 2,
+          "media_count": 442,
+          "tweet_count": 4767
+        },
+        "url": "",
+        "username": "JangHeya8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2123393826106777828",
+    "created_at": "2026-11-19T12:31:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T13:31:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123393826106777828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1569961578023505922",
+          "start": 3,
+          "username": "TokihoJunko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123393826106777828",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107514312134918352",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TokihoJunko: 不幸最残酷的地方在于它夺走语言。真正处在不幸里的人，往往说不清自己的处境，说出来也只是重复、抱怨、前言不搭后语。旁观者会本能地躲开，因为不幸的人不体面，不好看，甚至让人厌烦。人们乐意同情的，常常是还保有尊严和表达能力的苦难；苦难一旦深过某条线，…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2123393826106777828",
+        "created_at": "2026-11-19T12:31:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:31:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123393826106777828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1569961578023505922",
+              "start": 3,
+              "username": "TokihoJunko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123393826106777828",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107514312134918352",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TokihoJunko: 不幸最残酷的地方在于它夺走语言。真正处在不幸里的人，往往说不清自己的处境，说出来也只是重复、抱怨、前言不搭后语。旁观者会本能地躲开，因为不幸的人不体面，不好看，甚至让人厌烦。人们乐意同情的，常常是还保有尊严和表达能力的苦难；苦难一旦深过某条线，…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1569961578023505922",
+        "conversation_id": "2107514312134918352",
+        "created_at": "2026-10-06T16:52:22.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T17:52:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107514312134918352"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107514312134918352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1794,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不幸最残酷的地方在于它夺走语言。真正处在不幸里的人，往往说不清自己的处境，说出来也只是重复、抱怨、前言不搭后语。旁观者会本能地躲开，因为不幸的人不体面，不好看，甚至让人厌烦。人们乐意同情的，常常是还保有尊严和表达能力的苦难；苦难一旦深过某条线，它引起的就不再是同情，而是回避。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123393826106777828",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 1084,
+          "like_count": 12652,
+          "listed_count": 2,
+          "media_count": 479,
+          "tweet_count": 3205
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-14T08:09:56.000Z",
+        "description": "如星空般深蓝\nINIAD 9th",
+        "id": "1569961578023505922",
+        "is_identity_verified": false,
+        "location": "画面越し",
+        "most_recent_tweet_id": "2123365434540142642",
+        "name": "純子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569961578023505922/1697323623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091717039073402880/g03WnKPq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7754,
+          "following_count": 1128,
+          "like_count": 17323,
+          "listed_count": 27,
+          "media_count": 801,
+          "tweet_count": 9387
+        },
+        "url": "",
+        "username": "TokihoJunko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

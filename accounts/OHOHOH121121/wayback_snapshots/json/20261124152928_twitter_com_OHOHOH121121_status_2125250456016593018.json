@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2125065883181855167",
+    "created_at": "2026-11-24T15:29:28.000Z",
+    "display_text_range": [
+      11,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T16:29:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125250456016593018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2090098216331284480",
+          "start": 0,
+          "username": "linfrhsgs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125250456016593018",
+    "in_reply_to_user_id": "2090098216331284480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125065883181855167",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@linfrhsgs 美丽之.....皮肤状态好好...."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2592,
+        "media_key": "3_2125065876575797248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3AJ9mawAAqjpg.jpg",
+        "width": 1944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2125065883181855167",
+        "created_at": "2026-11-24T15:29:28.000Z",
+        "display_text_range": [
+          11,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:29:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125250456016593018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2090098216331284480",
+              "start": 0,
+              "username": "linfrhsgs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125250456016593018",
+        "in_reply_to_user_id": "2090098216331284480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125065883181855167",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@linfrhsgs 美丽之.....皮肤状态好好...."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125065876575797248"
+          ]
+        },
+        "author_id": "2090098216331284480",
+        "conversation_id": "2125065883181855167",
+        "created_at": "2026-11-24T03:16:03.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:16:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125065883181855167"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/efi83LhVp3",
+              "end": 23,
+              "expanded_url": "https://x.com/linfrhsgs/status/2125065883181855167/photo/1",
+              "media_key": "3_2125065876575797248",
+              "start": 0,
+              "url": "https://t.co/efi83LhVp3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125065883181855167",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125065876575797248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1085,
+          "like_count": 60,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/efi83LhVp3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125250456016593018",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 1084,
+          "like_count": 12733,
+          "listed_count": 2,
+          "media_count": 487,
+          "tweet_count": 3256
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T15:29:37.000Z",
+        "description": "",
+        "id": "2090098216331284480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125153233425559750",
+        "name": "lin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090098216331284480/1794955431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122823056314011648/nYP1a1Ag_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 16,
+          "like_count": 2063,
+          "listed_count": 0,
+          "media_count": 282,
+          "tweet_count": 576
+        },
+        "url": "",
+        "username": "linfrhsgs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

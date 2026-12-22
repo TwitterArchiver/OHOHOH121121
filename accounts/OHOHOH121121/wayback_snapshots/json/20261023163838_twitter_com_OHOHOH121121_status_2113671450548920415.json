@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2113653535435083898",
+    "created_at": "2026-10-23T16:38:38.000Z",
+    "display_text_range": [
+      27,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T17:38:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113671450548920415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2083858416402079745",
+          "start": 0,
+          "username": "EvansRichter"
+        },
+        {
+          "end": 26,
+          "id": "1743248793003491328",
+          "start": 14,
+          "username": "fjfhhh25366"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113671450548920415",
+    "in_reply_to_user_id": "2083858416402079745",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113670932632146012",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EvansRichter @fjfhhh25366 害...."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2113653535435083898",
+        "created_at": "2026-10-23T16:38:38.000Z",
+        "display_text_range": [
+          27,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T17:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113671450548920415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2083858416402079745",
+              "start": 0,
+              "username": "EvansRichter"
+            },
+            {
+              "end": 26,
+              "id": "1743248793003491328",
+              "start": 14,
+              "username": "fjfhhh25366"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113671450548920415",
+        "in_reply_to_user_id": "2083858416402079745",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113670932632146012",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EvansRichter @fjfhhh25366 害...."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083858416402079745",
+        "conversation_id": "2113653535435083898",
+        "created_at": "2026-10-23T16:36:35.000Z",
+        "display_text_range": [
+          27,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T17:36:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113670932632146012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2026259002813005824",
+              "start": 0,
+              "username": "OHOHOH121121"
+            },
+            {
+              "end": 26,
+              "id": "1743248793003491328",
+              "start": 14,
+              "username": "fjfhhh25366"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113670932632146012",
+        "in_reply_to_user_id": "2026259002813005824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113667551595225303",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OHOHOH121121 @fjfhhh25366 emmm，也许会让她态度更差"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113671450548920415",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 517,
+          "following_count": 989,
+          "like_count": 11975,
+          "listed_count": 2,
+          "media_count": 416,
+          "tweet_count": 2906
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男 \n自由意志共产主义\n马克思主义\nLGBTQ+全友好\n🇵🇸🕊️\n07\nENFP\n欢迎互fo，互fo欢迎扩列",
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113671236828160078",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2101715146641211874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098376155514724352/Dmxindkp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 465,
+          "following_count": 1072,
+          "like_count": 17546,
+          "listed_count": 0,
+          "media_count": 143,
+          "tweet_count": 4361
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-05T12:31:26.000Z",
+        "description": "我不认识你\n匿名提问箱在下面⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fjfhhh25366/pix",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fjfhhh25366/pix",
+                "start": 0,
+                "url": "https://t.co/1Jl9XWD73J"
+              }
+            ]
+          }
+        },
+        "id": "1743248793003491328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113670756785967448",
+        "name": "我是天素罗",
+        "pinned_tweet_id": "2105705783510098178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1743248793003491328/1778694815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104908329546059776/C7Fmwd8R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 880,
+          "like_count": 8219,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 382
+        },
+        "url": "https://t.co/1Jl9XWD73J",
+        "username": "fjfhhh25366",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

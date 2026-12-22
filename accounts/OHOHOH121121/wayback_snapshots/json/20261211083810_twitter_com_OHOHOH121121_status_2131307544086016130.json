@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2131307544086016130",
+    "created_at": "2026-12-11T08:38:10.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T09:38:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131307544086016130"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/YiDiLeiTvT/sta…",
+          "end": 142,
+          "expanded_url": "https://twitter.com/YiDiLeiTvT/status/2131097971978875014",
+          "start": 119,
+          "url": "https://t.co/pPwBJ3BzSA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131307544086016130",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131097971978875014",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个行为本意是好的并没有错啦.....\n我们只能做到的是不辜负自己就是了，至少做自己认为正确的事情也尽力帮人就对了。\n后续什么的让他们自己走吧，劝都劝了他们还继续做的话就只能说好自为之吧。\n除非真的想要脱离泥潭否则怎么帮忙都是无用功的。 https://t.co/pPwBJ3BzSA"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2131307544086016130",
+        "created_at": "2026-12-11T08:38:10.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:38:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131307544086016130"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/YiDiLeiTvT/sta…",
+              "end": 142,
+              "expanded_url": "https://twitter.com/YiDiLeiTvT/status/2131097971978875014",
+              "start": 119,
+              "url": "https://t.co/pPwBJ3BzSA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131307544086016130",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131097971978875014",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个行为本意是好的并没有错啦.....\n我们只能做到的是不辜负自己就是了，至少做自己认为正确的事情也尽力帮人就对了。\n后续什么的让他们自己走吧，劝都劝了他们还继续做的话就只能说好自为之吧。\n除非真的想要脱离泥潭否则怎么帮忙都是无用功的。 https://t.co/pPwBJ3BzSA"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563692479362215936",
+        "conversation_id": "2131097971978875014",
+        "created_at": "2026-12-10T18:45:25.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T19:45:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131097971978875014"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131097971978875014",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 8092,
+          "like_count": 159,
+          "quote_count": 6,
+          "reply_count": 25,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "我以前劝过一个女孩不要自残或者od，那时候我是发自内心的希望她不要伤害自己。很久以后我在推特上刷到一个人骂那个劝她的人，我才意识到原来我当时那样可能很讨厌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131307544086016130",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 614,
+          "following_count": 1104,
+          "like_count": 13560,
+          "listed_count": 2,
+          "media_count": 538,
+          "tweet_count": 3439
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-28T00:58:42.000Z",
+        "description": "Ovo？150cm/150kg",
+        "id": "1563692479362215936",
+        "is_identity_verified": false,
+        "location": "象牙塔",
+        "most_recent_tweet_id": "2131181693155635589",
+        "name": "Evelynn",
+        "pinned_tweet_id": "2127810305308885332",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563692479362215936/1796892828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130949091672944641/3qX2vnKC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 54,
+          "like_count": 5358,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 617
+        },
+        "url": "",
+        "username": "YiDiLeiTvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

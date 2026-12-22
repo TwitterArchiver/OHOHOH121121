@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2131619809448395050",
+    "created_at": "2026-12-12T05:19:00.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T06:19:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131619809448395050"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1357864454029942784",
+          "start": 3,
+          "username": "returnsizer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131619809448395050",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131446171973640538",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @returnsizer: 玛德最烦那种人 嘴上说鄙视/反AI实则只是在乎自己利益然后该用AI写歌用AI写歌 该用AI配音就用AI配音 这时候也不想着AI石块了 也不喷AI了 也不维护其他人的利益了 那你踏马的反了个几把AI 你不能只是因为石头砸的是自己的脚才想到治理你自…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2131619809448395050",
+        "created_at": "2026-12-12T05:19:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T06:19:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131619809448395050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1357864454029942784",
+              "start": 3,
+              "username": "returnsizer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131619809448395050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131446171973640538",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @returnsizer: 玛德最烦那种人 嘴上说鄙视/反AI实则只是在乎自己利益然后该用AI写歌用AI写歌 该用AI配音就用AI配音 这时候也不想着AI石块了 也不喷AI了 也不维护其他人的利益了 那你踏马的反了个几把AI 你不能只是因为石头砸的是自己的脚才想到治理你自…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1357864454029942784",
+        "conversation_id": "2131446171973640538",
+        "created_at": "2026-12-11T17:49:02.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T18:49:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131446171973640538"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131446171973640538",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 628,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "玛德最烦那种人 嘴上说鄙视/反AI实则只是在乎自己利益然后该用AI写歌用AI写歌 该用AI配音就用AI配音 这时候也不想着AI石块了 也不喷AI了 也不维护其他人的利益了 那你踏马的反了个几把AI 你不能只是因为石头砸的是自己的脚才想到治理你自己的一亩三分地吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131619809448395050",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 633,
+          "following_count": 1135,
+          "like_count": 13704,
+          "listed_count": 2,
+          "media_count": 540,
+          "tweet_count": 3458
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-06T01:31:36.000Z",
+        "description": "DM OK\nThem/They\n光复赛博利亚\n总有一天要自由地活下去\nVocaloidP/Mixing Engineer/Mastering Engineer\n@nekokostore",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 80,
+                "username": "nekokostore"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yorihim3.bandcamp.com",
+                "end": 23,
+                "expanded_url": "https://yorihim3.bandcamp.com",
+                "start": 0,
+                "url": "https://t.co/E5a9QIwK96"
+              }
+            ]
+          }
+        },
+        "id": "1357864454029942784",
+        "is_identity_verified": false,
+        "location": "勃立神社",
+        "most_recent_tweet_id": "2131446171973640538",
+        "name": "Rockflos123 GUMigazer ii 2027/6/26💩💩💩",
+        "pinned_tweet_id": "2127008914982257089",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1357864454029942784/1792326701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102716282932183040/Zw-BNa0w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 2462,
+          "like_count": 26542,
+          "listed_count": 5,
+          "media_count": 316,
+          "tweet_count": 3131
+        },
+        "url": "https://t.co/E5a9QIwK96",
+        "username": "returnsizer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

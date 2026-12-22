@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132014830047707136"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2132014842009796979",
+    "created_at": "2026-12-13T07:28:43.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T08:28:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132014842009796979"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xHT3Y6NraU",
+          "end": 30,
+          "expanded_url": "https://x.com/OHOHOH121121/status/2132014842009796979/photo/1",
+          "media_key": "3_2132014830047707136",
+          "start": 7,
+          "url": "https://t.co/xHT3Y6NraU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132014842009796979",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132014830047707136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你推的爆雷。 https://t.co/xHT3Y6NraU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2132014830047707136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZwMSjbwAAMN4C.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132014830047707136"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2132014842009796979",
+        "created_at": "2026-12-13T07:28:43.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T08:28:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132014842009796979"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xHT3Y6NraU",
+              "end": 30,
+              "expanded_url": "https://x.com/OHOHOH121121/status/2132014842009796979/photo/1",
+              "media_key": "3_2132014830047707136",
+              "start": 7,
+              "url": "https://t.co/xHT3Y6NraU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132014842009796979",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132014830047707136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你推的爆雷。 https://t.co/xHT3Y6NraU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132014842009796979",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 645,
+          "following_count": 1147,
+          "like_count": 13796,
+          "listed_count": 2,
+          "media_count": 547,
+          "tweet_count": 3487
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2129890871126761564",
+    "created_at": "2026-12-07T10:48:49.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T11:48:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129890871126761564"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2062500298879549441",
+          "start": 3,
+          "username": "planetarygear1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129890871126761564",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 276
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129611292390617352",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @planetarygear1: 我觉得国内搞同人很卷很卷很卷……放在推特会被许多人夸赞的画在国内的平台只会被评价为“鬼图”“你这么大了只能画到这种程度吗”“画生完蛋了”“ai”“再练练”之类的，也有对同担比较宽容的人，但很多人更喜欢刻薄地说话，我猜是显得自己不好惹……但…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2129890871126761564",
+        "created_at": "2026-12-07T10:48:49.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T11:48:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129890871126761564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2062500298879549441",
+              "start": 3,
+              "username": "planetarygear1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129890871126761564",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 276
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129611292390617352",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @planetarygear1: 我觉得国内搞同人很卷很卷很卷……放在推特会被许多人夸赞的画在国内的平台只会被评价为“鬼图”“你这么大了只能画到这种程度吗”“画生完蛋了”“ai”“再练练”之类的，也有对同担比较宽容的人，但很多人更喜欢刻薄地说话，我猜是显得自己不好惹……但…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2062500298879549441",
+        "conversation_id": "2129611292390617352",
+        "created_at": "2026-12-06T16:17:53.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:17:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129611292390617352"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129611292390617352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 407,
+          "impression_count": 504502,
+          "like_count": 3685,
+          "quote_count": 109,
+          "reply_count": 106,
+          "retweet_count": 276
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得国内搞同人很卷很卷很卷……放在推特会被许多人夸赞的画在国内的平台只会被评价为“鬼图”“你这么大了只能画到这种程度吗”“画生完蛋了”“ai”“再练练”之类的，也有对同担比较宽容的人，但很多人更喜欢刻薄地说话，我猜是显得自己不好惹……但愿不是我的错觉……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129890871126761564",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 1095,
+          "like_count": 13363,
+          "listed_count": 2,
+          "media_count": 524,
+          "tweet_count": 3391
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-04T11:43:53.000Z",
+        "description": "转生中/🧣🔮",
+        "id": "2062500298879549441",
+        "is_identity_verified": false,
+        "location": "被窝",
+        "most_recent_tweet_id": "2129888190496731220",
+        "name": "planetarygear",
+        "pinned_tweet_id": "2088472384387100816",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064703890717904896/COoSjGuG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1787,
+          "following_count": 78,
+          "like_count": 5036,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 1504
+        },
+        "url": "",
+        "username": "planetarygear1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

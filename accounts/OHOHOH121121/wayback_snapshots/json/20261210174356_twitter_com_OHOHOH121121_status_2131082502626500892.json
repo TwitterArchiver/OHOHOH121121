@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2131012535335711180",
+    "created_at": "2026-12-10T17:43:56.000Z",
+    "display_text_range": [
+      15,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T18:43:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131082502626500892"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2086069599968137216",
+          "start": 0,
+          "username": "corpsegirlrot"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131082502626500892",
+    "in_reply_to_user_id": "2086069599968137216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131012535335711180",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@corpsegirlrot 这种时候会一直哭个不停一直哭一直哭。\n然后就思考很多很多东西不知不觉时间过去好多小时了父母回来了就表现正常了。\n这是以前状态的时候。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2131012535335711180",
+        "created_at": "2026-12-10T17:43:56.000Z",
+        "display_text_range": [
+          15,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T18:43:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131082502626500892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2086069599968137216",
+              "start": 0,
+              "username": "corpsegirlrot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131082502626500892",
+        "in_reply_to_user_id": "2086069599968137216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131012535335711180",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@corpsegirlrot 这种时候会一直哭个不停一直哭一直哭。\n然后就思考很多很多东西不知不觉时间过去好多小时了父母回来了就表现正常了。\n这是以前状态的时候。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086069599968137216",
+        "conversation_id": "2131012535335711180",
+        "created_at": "2026-12-10T13:05:55.000Z",
+        "display_text_range": [
+          0,
+          210
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:05:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131012535335711180"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131012535335711180",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1704,
+          "like_count": 55,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "Ребята, мне очень плохо. Подскажите пожалуйста как вы удерживаете себя от суицида когда испытываете сильную импульсивность и эмоции? То есть в момент когда все обесценивается и как будто ничего не останавливает"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131082502626500892",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 1101,
+          "like_count": 13484,
+          "listed_count": 2,
+          "media_count": 535,
+          "tweet_count": 3429
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T12:44:11.000Z",
+        "description": "Hi!! I'm Kelly",
+        "id": "2086069599968137216",
+        "is_identity_verified": false,
+        "location": "A field full of flowers",
+        "most_recent_tweet_id": "2131012535335711180",
+        "name": "Kelly",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086069599968137216/1794151815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121044525598511105/b-NNJwq6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 95,
+          "like_count": 3228,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 1156
+        },
+        "url": "",
+        "username": "corpsegirlrot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

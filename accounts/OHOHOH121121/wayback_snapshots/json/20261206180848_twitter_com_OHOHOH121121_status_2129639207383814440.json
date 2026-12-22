@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129639199188111361"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129639207383814440",
+    "created_at": "2026-12-06T18:08:48.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T19:08:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129639207383814440"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ff0I4QWFPi",
+          "end": 82,
+          "expanded_url": "https://x.com/OHOHOH121121/status/2129639207383814440/photo/1",
+          "media_key": "3_2129639199188111361",
+          "start": 59,
+          "url": "https://t.co/Ff0I4QWFPi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129639207383814440",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129639199188111361"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "记忆就像是海浪在我脑里拍打，拍打着，思考着往日的经历，\n好的，坏的，复杂情绪在内里蔓延，回过神来，已不在那些海浪里。 https://t.co/Ff0I4QWFPi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2129639199188111361",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3_kX9a0AEQs1-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129639199188111361"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129639207383814440",
+        "created_at": "2026-12-06T18:08:48.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T19:08:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129639207383814440"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ff0I4QWFPi",
+              "end": 82,
+              "expanded_url": "https://x.com/OHOHOH121121/status/2129639207383814440/photo/1",
+              "media_key": "3_2129639199188111361",
+              "start": 59,
+              "url": "https://t.co/Ff0I4QWFPi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129639207383814440",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129639199188111361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "记忆就像是海浪在我脑里拍打，拍打着，思考着往日的经历，\n好的，坏的，复杂情绪在内里蔓延，回过神来，已不在那些海浪里。 https://t.co/Ff0I4QWFPi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129639207383814440",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 1099,
+          "like_count": 13362,
+          "listed_count": 2,
+          "media_count": 520,
+          "tweet_count": 3386
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

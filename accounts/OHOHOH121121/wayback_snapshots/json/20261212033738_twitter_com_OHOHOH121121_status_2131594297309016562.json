@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123950823977910272"
+      ],
+      "media_source_tweet_id": [
+        "2123950836133077111"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2131594297309016562",
+    "created_at": "2026-12-12T03:37:38.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T04:37:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131594297309016562"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2107850162244911104",
+          "start": 3,
+          "username": "fhhkf9a"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/B5Xha9iUhC",
+          "end": 64,
+          "expanded_url": "https://x.com/fhhkf9a/status/2123950836133077111/photo/1",
+          "media_key": "3_2123950823977910272",
+          "start": 41,
+          "url": "https://t.co/B5Xha9iUhC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131594297309016562",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123950823977910272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123950836133077111",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fhhkf9a: 自介(⁠　⁠･⁠ω⁠･⁠)⁠\n前一個帳號被停用了... https://t.co/B5Xha9iUhC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2380,
+        "media_key": "3_2123950823977910272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnKBW-aAAAMgPR.jpg",
+        "width": 1843
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2123950830563016704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnKBvgawAAspec.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123950823977910272"
+          ],
+          "media_source_tweet_id": [
+            "2123950836133077111"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2131594297309016562",
+        "created_at": "2026-12-12T03:37:38.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T04:37:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131594297309016562"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2107850162244911104",
+              "start": 3,
+              "username": "fhhkf9a"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B5Xha9iUhC",
+              "end": 64,
+              "expanded_url": "https://x.com/fhhkf9a/status/2123950836133077111/photo/1",
+              "media_key": "3_2123950823977910272",
+              "start": 41,
+              "url": "https://t.co/B5Xha9iUhC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131594297309016562",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123950823977910272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123950836133077111",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fhhkf9a: 自介(⁠　⁠･⁠ω⁠･⁠)⁠\n前一個帳號被停用了... https://t.co/B5Xha9iUhC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123950823977910272",
+            "3_2123950830563016704"
+          ]
+        },
+        "author_id": "2107850162244911104",
+        "conversation_id": "2123950836133077111",
+        "created_at": "2026-11-21T01:25:15.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T02:25:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123950836133077111"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B5Xha9iUhC",
+              "end": 51,
+              "expanded_url": "https://x.com/fhhkf9a/status/2123950836133077111/photo/1",
+              "media_key": "3_2123950823977910272",
+              "start": 28,
+              "url": "https://t.co/B5Xha9iUhC"
+            },
+            {
+              "display_url": "pic.x.com/B5Xha9iUhC",
+              "end": 51,
+              "expanded_url": "https://x.com/fhhkf9a/status/2123950836133077111/photo/2",
+              "media_key": "3_2123950830563016704",
+              "start": 28,
+              "url": "https://t.co/B5Xha9iUhC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123950836133077111",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123950823977910272"
+          },
+          {
+            "media_key": "3_2123950830563016704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2567,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "自介(⁠　⁠･⁠ω⁠･⁠)⁠\n前一個帳號被停用了... https://t.co/B5Xha9iUhC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131594297309016562",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 632,
+          "following_count": 1133,
+          "like_count": 13665,
+          "listed_count": 2,
+          "media_count": 539,
+          "tweet_count": 3454
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T15:08:01.000Z",
+        "description": "Мне так одиноко. Почему я здесь одна? 非二元性別 | 泛性戀| 自殘|很社恐|歡迎互fo",
+        "id": "2107850162244911104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131593410683514886",
+        "name": "скучный",
+        "pinned_tweet_id": "2123950836133077111",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107850162244911104/1796749816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129170180488286208/EoaBMdT7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 76,
+          "like_count": 1112,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 171
+        },
+        "url": "",
+        "username": "fhhkf9a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

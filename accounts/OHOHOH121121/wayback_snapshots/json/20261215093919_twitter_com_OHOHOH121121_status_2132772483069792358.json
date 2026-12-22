@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132473292552622080"
+      ],
+      "media_source_tweet_id": [
+        "2132473301725491366"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2132772483069792358",
+    "created_at": "2026-12-15T09:39:19.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T10:39:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132772483069792358"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2006045614338179073",
+          "start": 3,
+          "username": "mswl21300"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5Sp3dBxnwv",
+          "end": 44,
+          "expanded_url": "https://x.com/mswl21300/status/2132473301725491366/photo/1",
+          "media_key": "3_2132473292552622080",
+          "start": 21,
+          "url": "https://t.co/5Sp3dBxnwv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132772483069792358",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2132473292552622080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1901
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132473301725491366",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mswl21300: 我受不了了 https://t.co/5Sp3dBxnwv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2132473292552622080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgRKUebUAAv3K3.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132473292552622080"
+          ],
+          "media_source_tweet_id": [
+            "2132473301725491366"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132772483069792358",
+        "created_at": "2026-12-15T09:39:19.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T10:39:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132772483069792358"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2006045614338179073",
+              "start": 3,
+              "username": "mswl21300"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5Sp3dBxnwv",
+              "end": 44,
+              "expanded_url": "https://x.com/mswl21300/status/2132473301725491366/photo/1",
+              "media_key": "3_2132473292552622080",
+              "start": 21,
+              "url": "https://t.co/5Sp3dBxnwv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132772483069792358",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132473292552622080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1901
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132473301725491366",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mswl21300: 我受不了了 https://t.co/5Sp3dBxnwv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132473292552622080"
+          ]
+        },
+        "author_id": "2006045614338179073",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132473301725491366",
+        "created_at": "2026-12-14T13:50:29.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:50:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132473301725491366"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5Sp3dBxnwv",
+              "end": 29,
+              "expanded_url": "https://x.com/mswl21300/status/2132473301725491366/photo/1",
+              "media_key": "3_2132473292552622080",
+              "start": 6,
+              "url": "https://t.co/5Sp3dBxnwv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132473301725491366",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132473292552622080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 556,
+          "impression_count": 123465,
+          "like_count": 8978,
+          "quote_count": 58,
+          "reply_count": 28,
+          "retweet_count": 1901
+        },
+        "reply_settings": "everyone",
+        "text": "我受不了了 https://t.co/5Sp3dBxnwv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132772483069792358",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 650,
+          "following_count": 1157,
+          "like_count": 14009,
+          "listed_count": 2,
+          "media_count": 562,
+          "tweet_count": 3541
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-30T16:52:11.000Z",
+        "description": "蘭鳴\n-\n18↑/中文⭕️/ENGLISH🔺/日本語は機械翻訳使用/❌AI❌\n\n❄️中心\nプロセカ→🎼❄️💧\n❌❄️🎨❄️\n\n基本什麼都吃一點。\n-",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/jzqsfasvvkcqsb…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/jzqsfasvvkcqsbg?t=3Ms1ae&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/won2cJ3IYr"
+              }
+            ]
+          }
+        },
+        "id": "2006045614338179073",
+        "is_identity_verified": false,
+        "location": "烏托邦",
+        "most_recent_tweet_id": "2132744744413647087",
+        "name": "らんか",
+        "pinned_tweet_id": "2087893869522567544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2006045614338179073/1777611867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006046281802866689/KSTEqr2V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 93,
+          "following_count": 213,
+          "like_count": 15705,
+          "listed_count": 0,
+          "media_count": 257,
+          "tweet_count": 1209
+        },
+        "url": "https://t.co/won2cJ3IYr",
+        "username": "mswl21300",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

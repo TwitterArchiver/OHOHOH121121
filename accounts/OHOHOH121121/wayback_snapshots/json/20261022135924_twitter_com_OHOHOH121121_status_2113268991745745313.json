@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113268917334679552"
+      ]
+    },
+    "author_id": "2026259002813005824",
+    "conversation_id": "2113265187436585194",
+    "created_at": "2026-10-22T13:59:24.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T14:59:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113268991745745313"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/nWDEouSSln",
+          "end": 23,
+          "expanded_url": "https://x.com/OHOHOH121121/status/2113268991745745313/photo/1",
+          "media_key": "3_2113268917334679552",
+          "start": 0,
+          "url": "https://t.co/nWDEouSSln"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113268991745745313",
+    "in_reply_to_user_id": "2026259002813005824",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2113268917334679552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113265187436585194",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/nWDEouSSln"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1046,
+        "media_key": "3_2113268917334679552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPW4jyboAA8kuC.jpg",
+        "width": 1069
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2113265009451274240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPTVFybEAAGTnV.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113268917334679552"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2113265187436585194",
+        "created_at": "2026-10-22T13:59:24.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T14:59:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113268991745745313"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nWDEouSSln",
+              "end": 23,
+              "expanded_url": "https://x.com/OHOHOH121121/status/2113268991745745313/photo/1",
+              "media_key": "3_2113268917334679552",
+              "start": 0,
+              "url": "https://t.co/nWDEouSSln"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113268991745745313",
+        "in_reply_to_user_id": "2026259002813005824",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2113268917334679552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113265187436585194",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/nWDEouSSln"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113265009451274240"
+          ]
+        },
+        "author_id": "2026259002813005824",
+        "conversation_id": "2113265187436585194",
+        "created_at": "2026-10-22T13:44:17.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T14:44:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113265187436585194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i7l6itmOYv",
+              "end": 161,
+              "expanded_url": "https://x.com/OHOHOH121121/status/2113265187436585194/photo/1",
+              "media_key": "3_2113265009451274240",
+              "start": 138,
+              "url": "https://t.co/i7l6itmOYv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113265187436585194",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113265009451274240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "看到最后内阁废除死刑我已力竭我已崩溃我已无助，ok怎么说呢，如果废除死刑就给他无期徒刑关进监狱死都不出来吧。但是关22年就可以出来了开玩笑呢。本来要强奸人强奸不成杀人这东西不是误杀案啊.....这是故意杀人罪啊.....我真的没招了啊.....\n内阁到底要干什么，我真的怒了 https://t.co/i7l6itmOYv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113268991745745313",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 515,
+          "following_count": 988,
+          "like_count": 11874,
+          "listed_count": 2,
+          "media_count": 412,
+          "tweet_count": 2881
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

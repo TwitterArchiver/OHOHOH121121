@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2026259002813005824",
+    "conversation_id": "2122558003002114195",
+    "created_at": "2026-11-17T15:50:20.000Z",
+    "display_text_range": [
+      14,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T16:50:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122718991944929713"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1847657997528391680",
+          "start": 0,
+          "username": "chng16207081"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122718991944929713",
+    "in_reply_to_user_id": "1847657997528391680",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122558003002114195",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chng16207081 这样子的话世界上会多很多很多轮奸和强奸。并且会有更加多其他新犯罪命名。\n当然如果是幻想就无所谓呱😋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026259002813005824",
+        "conversation_id": "2122558003002114195",
+        "created_at": "2026-11-17T15:50:20.000Z",
+        "display_text_range": [
+          14,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:50:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122718991944929713"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1847657997528391680",
+              "start": 0,
+              "username": "chng16207081"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122718991944929713",
+        "in_reply_to_user_id": "1847657997528391680",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122558003002114195",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chng16207081 这样子的话世界上会多很多很多轮奸和强奸。并且会有更加多其他新犯罪命名。\n当然如果是幻想就无所谓呱😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1847657997528391680",
+        "conversation_id": "2122558003002114195",
+        "created_at": "2026-11-17T05:10:37.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T06:10:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122558003002114195"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122558003002114195",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 228,
+          "impression_count": 373161,
+          "like_count": 3070,
+          "quote_count": 24,
+          "reply_count": 358,
+          "retweet_count": 155
+        },
+        "reply_settings": "everyone",
+        "text": "操你妈的这个世界就不能没有性病吗，所有男的都是大几把，想做爱就做爱，公共场合允许乱交当家常便饭，女人还不会因为内射怀孕，这就是我梦想的世界啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T11:33:13.000Z",
+        "description": "マレーシアの女の子です。日本語はあまり話せません😭 英語は少しだけ、中国語は大丈夫です！\n多重意識システムの方や日本の方と仲良くなれたら嬉しいです……\n現在、MDD（うつ病）、ADHD、自閉スペクトラム症と診断されています。\n（翻訳機を使っているので、変なところがあったらごめんなさい💦）",
+        "id": "2026259002813005824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122718991944929713",
+        "name": "梦幻的奇迹乐园",
+        "pinned_tweet_id": "2070738909764698427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026259002813005824/1776045500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043507606573236224/EkW7gXpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 589,
+          "following_count": 1078,
+          "like_count": 12591,
+          "listed_count": 2,
+          "media_count": 478,
+          "tweet_count": 3185
+        },
+        "url": "",
+        "username": "OHOHOH121121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-19T15:16:19.000Z",
+        "description": "",
+        "id": "1847657997528391680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122703093699936422",
+        "name": "zim",
+        "pinned_tweet_id": "2120802458134011979",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1847657997528391680/1794398127",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120485504416395264/sfs0suaL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 710,
+          "following_count": 0,
+          "like_count": 76,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 50
+        },
+        "url": "",
+        "username": "chng16207081",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
